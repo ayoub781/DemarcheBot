@@ -21,6 +21,8 @@ LLM_MODEL = "qwen2.5:7b-instruct"         # même modèle pour tous les niveaux
 TEMPERATURE = 0.2
 MAX_TOKENS = 600
 SEED = 42
+NUM_CTX = 8192          # taille du contexte d'Ollama, fixée pour ne jamais couper le prompt
+OLLAMA_TIMEOUT = 900    # secondes d'attente maximum pour un appel (CPU lent + agent)
 
 # --- Recherche (niveau 1 et suivants) ---
 EMBED_MODEL = "intfloat/multilingual-e5-small"

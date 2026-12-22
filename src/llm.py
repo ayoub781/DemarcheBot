@@ -18,13 +18,14 @@ def chat(messages, tools=None, temperature=config.TEMPERATURE, seed=config.SEED)
             "temperature": temperature,
             "seed": seed,
             "num_predict": config.MAX_TOKENS,
+            "num_ctx": config.NUM_CTX,
         },
     }
     if tools:
         payload["tools"] = tools
 
     t0 = time.perf_counter()
-    r = requests.post(f"{config.OLLAMA_URL}/api/chat", json=payload, timeout=300)
+    r = requests.post(f"{config.OLLAMA_URL}/api/chat", json=payload, timeout=config.OLLAMA_TIMEOUT)
     r.raise_for_status()
     latency = time.perf_counter() - t0
     data = r.json()

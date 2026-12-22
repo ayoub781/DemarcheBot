@@ -89,15 +89,30 @@ def run(level: str, trials: int, only: str | None):
         cases = [c for c in cases if c["id"] in only.split(",")]
     config.RESULTS_CSV.parent.mkdir(parents=True, exist_ok=True)
     new = not config.RESULTS_CSV.exists()
+    # Reprise : on ne refait pas un essai déjà enregistré pour ce niveau
+    deja = set()
+    if not new:
+        with open(config.RESULTS_CSV, encoding="utf-8") as f0:
+            deja = {(r["case_id"], r["trial"]) for r in csv.DictReader(f0) if r["level"] == level}
     with open(config.RESULTS_CSV, "a", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         if new:
             w.writeheader()
         for case in cases:
             for trial in range(trials):
+                if (case["id"], str(trial)) in deja:
+                    print(f"[N{level}] {case['id']} essai {trial}: déjà fait, ignoré")
+                    continue
                 seed = config.SEED + trial
-                res = answer(case["question"], seed=seed)
+                try:
+                    res = answer(case["question"], seed=seed)
+                except Exception as e:  # délai dépassé, Ollama arrêté... : on note l'échec et on continue
+                    res = {"text": f"ERREUR : {type(e).__name__} {e}"[:500], "prompt_tokens": 0,
+                           "completion_tokens": 0, "latency_s": 0, "retrieved_fiches": None}
+                    print(f"[N{level}] {case['id']} essai {trial}: ERREUR {type(e).__name__}")
                 g = grade(case, res)
+                if res["text"].startswith("ERREUR"):
+                    g["correct"] = 0
                 row = {"date": datetime.now().isoformat(timespec="seconds"), "level": level,
                        "case_id": case["id"], "type": case["type"], "trial": trial, "seed": seed,
                        **g, "prompt_tokens": res["prompt_tokens"],
@@ -105,6 +120,11 @@ def run(level: str, trials: int, only: str | None):
                        "latency_s": res["latency_s"], "answer": res["text"][:2000]}
                 w.writerow(row)
                 f.flush()
+                if res.get("trace") is not None:  # niveaux 2+ : on garde les appels d'outils
+                    with open(config.RESULTS_CSV.parent / "traces.jsonl", "a", encoding="utf-8") as t:
+                        t.write(json.dumps({"date": row["date"], "level": level,
+                                            "case_id": case["id"], "trial": trial,
+                                            "trace": res["trace"]}, ensure_ascii=False) + "\n")
                 print(f"[N{level}] {case['id']} essai {trial}: correct={g['correct']}")
 
 
