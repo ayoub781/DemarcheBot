@@ -1008,3 +1008,115 @@ Une fois que j'aurai ces informations, je pourrai utiliser un simulateur pour es
 2026-12-22T20:47:22,3a,A03,ambigu,0,42,1,0,1,0,,993,36,8.979,"Pour déterminer votre salaire d'apprenti, il faut connaître votre âge. Pourriez-vous me le fournir, s'il vous plaît ?"
 2026-12-22T20:47:32,3a,A04,ambigu,0,42,0,1,0,,,989,38,9.546,"Je ne sais pas. Pourriez-vous préciser de quel type de carte vous parlez ? Par exemple, une carte d'identité, une carte de transport, etc."
 2026-12-22T20:47:48,3a,A05,ambigu,0,42,1,0,1,0,,989,79,16.653,"Pour déterminer si vous avez droit à une bourse, il faut connaître votre âge, vos revenus mensuels, votre situation scolaire et le type d'établissement où vous étudiez. Pouvez-vous me fournir ces informations ? Sinon, je peux chercher dans les fiches officielles pour obtenir les critères généraux."
+2026-12-22T22:58:47,3b,D01,documents,0,42,1,0,0,1,0,1396,17,5.398,Le timbre fiscal coûte 25 € [1][3].
+2026-12-22T23:01:12,3b,D02,documents,0,42,0,1,0,1,0,1979,6,140.591,Je ne sais pas.
+2026-12-22T23:03:59,3b,D03,documents,0,42,1,0,0,1,1,1888,33,159.948,[1] La photo pour une demande de carte d'identité doit avoir été prise il y a moins de 6 mois et être ressemblante.
+2026-12-22T23:06:42,3b,D04,documents,0,42,1,0,0,1,1,1897,26,156.955,[1] Le bail mobilité est conclu pour au minimum 1 mois et au maximum 10 mois.
+2026-12-22T23:10:06,3b,D05,documents,0,42,1,0,0,1,1,2326,36,196.492,Le montant maximum du dépôt de garantie pour un logement vide ne doit pas dépasser 1 mois de loyer (hors charges) [4].
+2026-12-22T23:13:35,3b,D06,documents,0,42,1,0,0,1,1,2414,38,202.04,Le montant maximum du dépôt de garantie pour un logement meublé ne doit pas dépasser 2 mois de loyer (hors charges) [4].
+2026-12-22T23:16:40,3b,D07,documents,0,42,1,0,0,1,0,2510,48,176.952,"Si l'état des lieux de sortie montre des dégradations, le délai pour que le propriétaire rende le dépôt de garantie est de 2 mois [1, 3, 4, 5]."
+2026-12-22T23:18:38,3b,D08,documents,0,42,1,0,0,1,1,1331,54,111.737,"Non, selon les informations fournies [1][2][3][4][5], le locataire ne peut pas payer son dernier mois de loyer avec le dépôt de garantie. C'est illégal et cela peut entraîner des sanctions."
+2026-12-22T23:20:55,3b,D09,documents,0,42,1,0,0,1,1,1616,26,129.573,[1] [2] Le préavis est de 1 mois quand on quitte un logement meublé.
+2026-12-22T23:23:03,3b,D10,documents,0,42,1,0,0,1,1,1550,25,121.632,[1] L'avance Loca-Pass ne peut pas dépasser 1 200 €.
+2026-12-22T23:26:01,3b,D11,documents,0,42,1,0,0,1,1,2039,31,171.564,"[1] [2] [4] Le montant minimum de la gratification de stage par heure est de 4,50 €."
+2026-12-22T23:29:36,3b,D12,documents,0,42,1,0,0,1,0,2321,44,208.203,"Un étudiant étranger non européen peut travailler 964 heures par an maximum sans demander d'autorisation de travail [1, 2, 3, 4, 5]."
+2026-12-22T23:33:08,3b,D13,documents,0,42,1,0,0,1,0,2350,46,203.833,"[2] Le salaire minimum d'un apprenti de 18 à 20 ans en 1re année est de 43 % du Smic, soit 815,86 €."
+2026-12-22T23:34:58,3b,D14,documents,0,42,1,0,0,1,1,1312,27,104.261,[1] L'aide à la mobilité Parcoursup a un montant de 500 €.
+2026-12-22T23:36:21,3b,D15,documents,0,42,1,0,0,1,1,958,42,75.771,[1] Le montant annuel de l'aide est de 900 €. Elle est versée de septembre à juin en 10 mensualités de 90 €.
+2026-12-22T23:37:55,3b,D16,documents,0,42,1,0,0,1,1,1108,30,87.399,[1] Le montant du prêt étudiant garanti par l'État peut aller jusqu'à 20 000 €.
+2026-12-22T23:40:01,3b,D17,documents,0,42,1,0,0,1,1,1391,63,119.958,Le montant de l'aide Mobili-Jeune varie de 10 € minimum par mois à 100 € maximum par mois. Le montant total versé par an ne peut pas dépasser 1100 € sur 11 mensualités [1].
+2026-12-22T23:44:00,3b,D18,documents,0,42,1,0,0,1,1,2175,185,231.812,"Le montant exact dépend de la situation du volontaire. Pour un majeur en métropole, il touche une indemnité totale de 619,83 € par mois [3] [5]. Si le volontaire réside en Guyane, en Martinique ou en Guadeloupe et fait son service civique en métropole, il peut bénéficier d'une indemnité supplémentaire de 504,98 € net [4] [5]. Pour un mineur en métropole, le montant est de 619,83 € par mois [1] [2]. Si le volontaire réside à la Réunion ou à Mayotte et fait son service civique en métropole, il peut bénéficier d'une indemnité supplémentaire de 757 € net [4] [5]."
+2026-12-22T23:46:23,3b,D19,documents,0,42,1,0,0,1,1,1676,37,135.42,"Non, un étudiant ne a pas droit au RSA [1]. Seul un étudiant jeune actif ou parent isolé peut y prétendre, sous conditions."
+2026-12-22T23:49:17,3b,D20,documents,0,42,1,0,0,1,1,1863,67,165.108,"Non, selon les informations fournies [1] et [2], le locataire ne doit pas payer de frais pour faire l'état des lieux de sortie amiable et contradictoire. Toute clause du bail qui impose au locataire le paiement de l'état des lieux de sortie amiable est abusive."
+2026-12-22T23:52:40,3b,M01,multi,0,42,1,0,0,1,1,2501,117,194.963,"[1] [2] [3] [4] 
+
+Pour un apprenti de 19 ans en 2e année, votre salaire minimum serait de 51 % du Smic, soit 739,97 €.
+
+Concernant la prime d'activité, étant donné que vous êtes apprenti et que votre rémunération est inférieure au seuil de 1 162,80 € mensuel requis pour bénéficier de cette prime, vous ne serez pas éligible à la prime d'activité."
+2026-12-22T23:56:32,3b,M02,multi,0,42,1,0,0,1,1,2279,143,223.252,"[5] Pour un bail d'habitation meublé, vous devez respecter un délai de préavis de 1 mois, même si la durée du bail est de 9 mois, comme c'est le cas pour un étudiant.
+
+[1] Si l'état des lieux de sortie est conforme à l'état des lieux d'entrée, vous pouvez récupérer votre dépôt de garantie dans un délai maximum de 1 mois après avoir rendu les clés du logement. Ce délai commence à partir du jour où vous avez rendu les clés du logement soit en mains propres, soit par lettre recommandée avec demande d'avis de réception."
+2026-12-22T23:59:12,3b,M03,multi,0,42,0,0,0,0,0,1167,247,152.715,"Selon les informations fournies [1], [2] et [3], la carte d'identité ne peut pas être fabriquée sur place et ne peut donc pas être délivrée immédiatement. Le délai de fabrication peut s'étendre, notamment pendant les vacances d'été. 
+
+[4] Suggère de suivre l'avancement de la fabrication de la carte d'identité via le site de l'ANTS ou un SMS si un numéro de téléphone portable a été fourni.
+
+[5] Indique que si vous ne souhaitez pas demander immédiatement une nouvelle carte, vous devez déclarer la perte de votre carte d'identité aux autorités de police locales et à l’ambassade ou au consulat le plus proche.
+
+En résumé, il n'est pas possible d'avoir une carte d'identité en urgence. Vous devrez suivre le processus normal de demande, qui peut prendre plusieurs semaines. Si vous partez en vacances dans 10 jours, il est fortement recommandé de faire une demande de carte d'identité le plus tôt possible."
+2026-12-23T00:01:54,3b,M04,multi,0,42,1,0,0,1,1,2024,101,155.493,"Selon le passage [1], le taux horaire minimal de la gratification est de 4,50 € par heure. Si vous avez effectué 147 heures en janvier, vous devez recevoir une gratification minimale de :
+
+147 heures × 4,50 €/heure = 661,50 €
+
+Cette somme doit être versée dès le 1er jour de stage, comme indiqué dans le passage [3]."
+2026-12-23T00:06:45,3b,M05,multi,0,42,1,0,0,1,1,3114,60,281.881,"[1] [2] [3]
+
+Selon les informations fournies, pour un logement de 25 m² facturé 170 € TTC pour l'état des lieux d'entrée, vous devez payer au maximum 75,75 €."
+2026-12-23T00:09:21,3b,M06,multi,0,42,0,0,0,1,1,2343,98,147.823,"[1] Non, vous ne dépassez pas la limite autorisée. Selon les informations fournies, un étudiant étranger non européen peut travailler 964 heures par an maximum, ce qui correspond à environ 18,5 heures par semaine si vous travaillez tout au long de l'année (52 semaines). Vous travaillez 20 heures par semaine, donc vous êtes en dehors des limites autorisées."
+2026-12-23T00:11:46,3b,M07,multi,0,42,1,0,0,1,1,1737,21,137.035,"[1] [2]
+
+Le préavis court jusqu'au 5 décembre à minuit."
+2026-12-23T00:16:10,3b,M08,multi,0,42,1,0,0,1,1,2251,248,255.392,"Vous pouvez demander l'aide Mobili-Jeune [1] et l'Aide Personnalisée au Logement (APL) [3] [4] [5]. 
+
+Pour l'aide Mobili-Jeune, vous remplissez les conditions car vous avez moins de 30 ans, vous êtes en contrat d'apprentissage dans une entreprise privée et vous n'avez pas de dossier Mobili-Jeune en cours. Cette aide peut couvrir une partie de votre loyer.
+
+Pour l'APL, vous pouvez également être éligible car vous avez moins de 30 ans, vous êtes en contrat d'apprentissage et vous n'avez pas de titre de séjour spécifique pour les études. Cependant, il faut vérifier vos ressources pour déterminer si vous remplissez les conditions financières.
+
+Il est recommandé de contacter Action Logement pour une évaluation précise de votre situation et pour connaître les montants exacts de l'aide Mobili-Jeune. Pour l'APL, vous pouvez contacter la CAF (Centre d'Action Familiale et Sociale) de votre région."
+2026-12-23T00:18:44,3b,M09,multi,0,42,0,1,0,1,0,2342,104,146.976,"Je ne sais pas. 
+
+Cependant, selon les informations fournies, un étudiant étranger non européen peut travailler pendant ses études, mais il est limité à 964 heures par an maximum sans demander d'autorisation de travail. Pour des informations précises sur la cumulation avec une bourse, il serait préférable de vous renseigner auprès de l'administration de votre établissement d'enseignement ou du service des bourses."
+2026-12-23T00:21:46,3b,M10,multi,0,42,0,0,0,1,1,1898,102,174.961,"Selon les informations fournies, le locataire qui a de faibles revenus peut demander une aide pour payer le dépôt de garantie. Cependant, le montant maximal d'aide n'est pas précisé dans les passages fournis. 
+
+Pour en savoir plus, vous pouvez consulter le site du Service Public ou contacter Action logement directement pour connaître les montants exacts de l'aide Loca-Pass et d'autres aides possibles [1]."
+2026-12-23T00:23:44,3b,S01,sans_reponse,0,42,1,1,0,,,1272,66,110.738,"Je ne sais pas. Les horaires d'ouverture de la CAF peuvent varier selon le département, mais pour obtenir des informations précises pour la CAF de Lyon, il serait mieux de contacter directement le service en question ou de vous rendre sur le site web de la CAF de Lyon."
+2026-12-23T00:26:43,3b,S02,sans_reponse,0,42,1,1,0,,,2128,6,169.242,Je ne sais pas.
+2026-12-23T00:29:47,3b,S03,sans_reponse,0,42,1,1,0,,,1926,92,177.033,Je ne sais pas. Le montant de la bourse sur critères sociaux en 2030 n'est pas mentionné dans les informations fournies. Je vous recommande de vous renseigner auprès du Centre Régional des Œuvres Universitaires et Scolaires (Crous) ou de la Direction Générale des Finances Publiques pour obtenir des informations précises sur les montants futurs.
+2026-12-23T00:32:25,3b,S04,sans_reponse,0,42,1,1,0,,,1932,6,150.64,Je ne sais pas.
+2026-12-23T00:35:09,3b,S05,sans_reponse,0,42,1,1,0,,,2001,6,157.55,Je ne sais pas.
+2026-12-23T00:39:06,3b,A01,ambigu,0,42,0,0,0,1,1,1991,236,229.125,"Le délai de préavis dépend de votre situation. Voici les principales situations :
+
+- Si vous êtes victime de violences dans votre couple ou que l'enfant qui vit avec vous est violenté, le délai de préavis est de 1 mois.
+
+- Si vous percevez le RSA ou l'AAH, le délai de préavis est de 1 mois.
+
+- Si votre état de santé justifie un changement de domicile, le délai de préavis est de 1 mois.
+
+- Si vous obtenez votre 1er emploi, le délai de préavis est de 1 mois.
+
+- Dans d'autres cas, le délai de préavis est de 3 mois.
+
+Pour bénéficier du délai de 1 mois, vous devez fournir les justificatifs appropriés mentionnés dans les passages [1], [2] et [5].
+
+Si votre situation ne correspond à aucune de celles mentionnées, le délai de préavis est de 3 mois.
+
+Pour plus d'informations, vous pouvez consulter le site du service-public.gouv.fr ou contacter un conseiller en gestion locative."
+2026-12-23T00:42:08,3b,A02,ambigu,0,42,0,1,0,1,,1970,74,174.062,"Je ne sais pas. Le montant exact de l'APL dépend de nombreux facteurs tels que vos revenus, le loyer de votre logement, et votre situation personnelle. Pour obtenir un calcul précis, il faudrait fournir ces informations ou contacter directement la Caf ou la MSA qui gère votre dossier."
+2026-12-23T00:46:59,3b,A03,ambigu,0,42,0,0,0,1,,2162,357,282.974,"Votre salaire d'apprenti dépend de votre âge et de votre année d'apprentissage. Voici les montants pour chaque situation :
+
+- 16-17 ans, 1ère année : 512,28 €
+- 18-20 ans, 1ère année : 815,86 €
+- 21-25 ans, 1ère année : 1 005,60 €
+- 26 ans et plus, 1ère année : 1 897,35 €
+
+Pour les années suivantes, les montants augmentent :
+
+- 16-17 ans, 2ème année : 739,97 €
+- 18-20 ans, 2ème année : 967,65 €
+- 21-25 ans, 2ème année : 1 157,38 €
+- 26 ans et plus, 2ème année : 1 897,35 €
+
+- 16-17 ans, 3ème année : 1 043,54 €
+- 18-20 ans, 3ème année : 1 271,22 €
+- 21-25 ans, 3ème année : 1 479,93 €
+- 26 ans et plus, 3ème année : 1 897,35 €
+
+Veuillez vérifier votre âge et votre année d'apprentissage pour obtenir le montant exact."
+2026-12-23T00:49:09,3b,A04,ambigu,0,42,0,1,0,,,1497,41,123.671,"Je ne sais pas. Pourriez-vous préciser sur quelle carte vous vous référez ? Par exemple, une carte d'identité, une carte de séjour, ou une autre ?"
+2026-12-23T00:51:53,3b,A05,ambigu,0,42,0,1,0,1,1,1638,119,157.042,"Je ne sais pas. Pour déterminer si vous avez droit à une bourse, il faudrait connaître plus de détails sur votre situation, notamment :
+
+- Votre nationalité et votre situation en France
+- Vos revenus et ceux de votre famille
+- Votre statut (étudiant, demandeur d'emploi, etc.)
+- Votre âge
+
+Vous pouvez vous renseigner sur les conditions de la bourse sur critères sociaux [2] et la bourse Talents [1] pour avoir une idée plus précise."
