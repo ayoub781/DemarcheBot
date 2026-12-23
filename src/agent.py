@@ -5,6 +5,7 @@ un ou plusieurs outils (on les exécute et on lui renvoie les résultats), soit 
 sa réponse finale. Toute action irréversible demande la confirmation de l'utilisateur.
 
 Usage : python -m src.agent "Ma question"
+        python -m src.agent --mcp "Ma question"   (niveau 3a : outils via le serveur MCP)
 """
 import json
 import re
@@ -57,12 +58,34 @@ def extraire_appels(message: dict) -> list[tuple[str, dict]]:
 
 class Agent:
     def __init__(self, retriever: HybridRetriever | None = None,
-                 auto_confirm: bool | None = None, verbose: bool = False):
+                 auto_confirm: bool | None = None, verbose: bool = False, via_mcp: bool = False):
         """auto_confirm : None = demander à l'utilisateur au clavier,
-        True = toujours accepter, False = toujours refuser (évaluation sans humain)."""
-        self.boite = Boite(retriever or HybridRetriever())
+        True = toujours accepter, False = toujours refuser (évaluation sans humain).
+        via_mcp : niveau 3a, les outils sont découverts et appelés via le serveur MCP."""
         self.auto_confirm = auto_confirm
         self.verbose = verbose
+        self.via_mcp = via_mcp
+        if via_mcp:
+            from src.mcp_client import ClientMCP
+            self.mcp = ClientMCP()                       # lance le serveur + tools/list
+            self.schemas = self.mcp.schemas_ollama()     # outils découverts, pas écrits ici
+            self.irreversibles = self.mcp.irreversibles()  # annotation destructiveHint
+            self.boite = Boite(None)                     # sert seulement à numéroter les passages
+        else:
+            self.boite = Boite(retriever or HybridRetriever())
+            self.schemas = TOOL_SCHEMAS
+            self.irreversibles = IRREVERSIBLES
+
+    def executer(self, nom: str, args: dict) -> str:
+        if not self.via_mcp:
+            return self.boite.executer(nom, args)
+        try:
+            texte = self.mcp.appeler(nom, args)          # tools/call
+        except Exception as e:
+            return f"Erreur dans {nom} : {e}"
+        if nom == "chercher_fiches" and not texte.startswith("Erreur"):
+            return self.boite.formater_passages(json.loads(texte))
+        return texte
 
     def confirmer(self, nom: str, args: dict) -> bool:
         if self.auto_confirm is not None:
@@ -82,7 +105,7 @@ class Agent:
         texte = ""
 
         for tour in range(1, MAX_TOURS + 1):
-            out = chat(messages, tools=TOOL_SCHEMAS, seed=seed)
+            out = chat(messages, tools=self.schemas, seed=seed)
             for k in total:
                 total[k] += out[k]
             msg = out["message"]
@@ -95,11 +118,11 @@ class Agent:
             messages.append({"role": "assistant", "content": msg.get("content", ""),
                              "tool_calls": msg.get("tool_calls") or []})
             for nom, args in appels:
-                if nom in IRREVERSIBLES and not self.confirmer(nom, args):
+                if nom in self.irreversibles and not self.confirmer(nom, args):
                     resultat = ("L'utilisateur a refusé cette action. Ne la refais pas ; "
                                 "réponds sans elle.")
                 else:
-                    resultat = self.boite.executer(nom, args)
+                    resultat = self.executer(nom, args)
                 trace.append({"tour": tour, "outil": nom, "arguments": args,
                               "resultat": resultat[:300]})
                 if self.verbose:
@@ -123,10 +146,11 @@ class Agent:
 
 
 if __name__ == "__main__":
-    q = " ".join(sys.argv[1:]) or ("Je quitte un logement vide avec un préavis de 3 mois. "
+    via_mcp = "--mcp" in sys.argv
+    q = " ".join(a for a in sys.argv[1:] if a != "--mcp") or ("Je quitte un logement vide avec un préavis de 3 mois. "
                                    "Le propriétaire a reçu ma lettre le 5 septembre. "
                                    "Jusqu'à quelle date le préavis court-il ?")
-    res = Agent(verbose=True)(q)
+    res = Agent(verbose=True, via_mcp=via_mcp)(q)
     print("\n=== Réponse ===\n" + res["text"])
     print(f"\n-- {res['prompt_tokens']}+{res['completion_tokens']} tokens, "
           f"{res['latency_s']} s, {len(res['trace'])} appel(s) d'outils")

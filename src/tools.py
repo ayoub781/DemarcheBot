@@ -190,7 +190,11 @@ class Boite:
         self.passages_vus = []
 
     def chercher_fiches(self, requete: str) -> str:
-        resultats = self.retriever.search(requete, k=config.TOP_K)
+        return self.formater_passages(self.retriever.search(requete, k=config.TOP_K))
+
+    def formater_passages(self, resultats: list[dict]) -> str:
+        """Numérote les passages [n] en continuant la numérotation de la demande en cours.
+        Utilisé aussi au niveau 3a sur les passages renvoyés par le serveur MCP."""
         blocs = []
         for p in resultats:
             if p["pid"] not in [q["pid"] for q in self.passages_vus]:

@@ -79,6 +79,9 @@ def get_level(level: str):
     if level == "2":
         from src.agent import Agent
         return Agent(auto_confirm=False)
+    if level == "3a":  # même agent, outils découverts et appelés via le serveur MCP
+        from src.agent import Agent
+        return Agent(auto_confirm=False, via_mcp=True)
     raise SystemExit(f"niveau inconnu : {level}")
 
 
