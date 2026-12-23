@@ -41,7 +41,12 @@ if __name__ == "__main__":
     import sys
     q = " ".join(sys.argv[2:]) or "Comment refaire une carte d'identité perdue ?"
     level = sys.argv[1] if len(sys.argv) > 1 else "0"
-    res = level0(q) if level == "0" else Level1()(q)
+    if level == "0":
+        res = level0(q)
+    elif level == "3b":
+        res = Level1(HybridRetriever(rerank=True))(q)
+    else:
+        res = Level1()(q)
     print(res["text"])
     print(f"\n-- {res['prompt_tokens']}+{res['completion_tokens']} tokens, {res['latency_s']} s")
     if res["retrieved"]:

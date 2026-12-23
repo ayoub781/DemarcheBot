@@ -14,9 +14,14 @@ def load_passages() -> list[dict]:
 
 
 class HybridRetriever:
-    def __init__(self, passages: list[dict] | None = None, use_dense: bool = True):
+    def __init__(self, passages: list[dict] | None = None, use_dense: bool = True,
+                 rerank: bool = False):
         self.passages = passages or load_passages()
         texts = [f"{p['titre']} — {p['section']} : {p['text']}" for p in self.passages]
+        self.texts = texts
+        self.rerank = rerank
+        if rerank:
+            self.reranker = _reranker()
         self.bm25 = BM25(texts)
         self.use_dense = use_dense
         if use_dense:
@@ -48,14 +53,28 @@ class HybridRetriever:
         rankings = [bm25_ids]
         if self.use_dense:
             rankings.append(self.dense_search(query, config.CANDIDATES))
-        fused = rrf(rankings, k=config.RRF_K)[:k]
-        return [self.passages[i] | {"score": round(s, 5)} for i, s in fused]
+        if not self.rerank:
+            fused = rrf(rankings, k=config.RRF_K)[:k]
+            return [self.passages[i] | {"score": round(s, 5)} for i, s in fused]
+
+        # Niveau 3b : un cross-encoder relit chaque couple (question, passage) en entier
+        # et reclasse les meilleurs candidats de la fusion RRF.
+        candidats = [i for i, _ in rrf(rankings, k=config.RRF_K)[:config.RERANK_CANDIDATES]]
+        scores = self.reranker.predict([(query, self.texts[i]) for i in candidats])
+        ordre = sorted(zip(candidats, scores), key=lambda x: -float(x[1]))[:k]
+        return [self.passages[i] | {"score": round(float(s), 5)} for i, s in ordre]
 
 
 @lru_cache(maxsize=1)
 def _encoder():
     from sentence_transformers import SentenceTransformer
     return SentenceTransformer(config.EMBED_MODEL, device="cpu")
+
+
+@lru_cache(maxsize=1)
+def _reranker():
+    from sentence_transformers import CrossEncoder
+    return CrossEncoder(config.RERANK_MODEL, device="cpu", max_length=512)
 
 
 def format_passages(passages: list[dict]) -> str:
