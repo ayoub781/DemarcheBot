@@ -30,6 +30,10 @@ TOP_K = 5            # passages donnés au LLM (Recall@5)
 RRF_K = 60           # constante de la fusion RRF
 CANDIDATES = 30      # candidats récupérés par BM25 et par les embeddings avant fusion
 
+# --- Niveau 3b : reranking (désactivé aux niveaux 0 à 3a) ---
+RERANK_MODEL = "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1"  # multilingue, CPU
+RERANK_CANDIDATES = 20   # les 20 premiers passages de la fusion RRF sont reclassés
+
 SYSTEM_PROMPT = """Tu es DémarchesBot, un assistant qui aide les étudiants et les alternants \
 vivant en France à comprendre leurs démarches administratives.
 Règles :

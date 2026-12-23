@@ -79,6 +79,10 @@ def get_level(level: str):
     if level == "2":
         from src.agent import Agent
         return Agent(auto_confirm=False)
+    if level == "3b":  # niveau 1 (RAG) + reranking : un seul changement, la recherche
+        from src import levels
+        from src.retrieval import HybridRetriever
+        return levels.Level1(HybridRetriever(rerank=True))
     if level == "3a":  # même agent, outils découverts et appelés via le serveur MCP
         from src.agent import Agent
         return Agent(auto_confirm=False, via_mcp=True)
