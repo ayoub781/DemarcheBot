@@ -1,0 +1,641 @@
+date,level,case_id,type,trial,seed,correct,abstained,asked_clarification,recall_at_k,citations_ok,prompt_tokens,completion_tokens,latency_s,answer
+2026-12-21T22:23:32,0,D01,documents,0,42,0,0,0,,,175,81,36.97,"Le coût du renouvellement d'une carte d'identité perdue en France est de 33 euros. Cependant, ce montant peut être sujet à modification. Pour avoir le montant exact et les informations les plus à jour, je vous recommande de vous rendre sur le site du ministère de l'Intérieur ou de contacter directement une mairie."
+2026-12-21T22:23:47,0,D02,documents,0,42,0,0,0,,,170,71,14.954,"Oui, il est possible d'obtenir une carte d'identité en urgence. Cependant, les délais peuvent varier selon les circonstances. Pour plus de précisions, il est recommandé de contacter votre préfecture ou le service des naturalisations et citoyenneté de votre ville."
+2026-12-21T22:24:03,0,D03,documents,0,42,0,0,0,,,172,72,15.786,"La photo pour une demande de carte d'identité doit généralement dater de moins de 3 mois. Cependant, il est toujours préférable de vérifier les dernières recommandations auprès de l'administration locale ou sur le site officiel de l'ANTS (Agence nationale des titres sécurisés)."
+2026-12-21T22:24:20,0,D04,documents,0,42,0,0,1,,,167,77,16.829,"La durée d'un bail mobilité peut varier selon les conditions spécifiques de chaque contrat. Généralement, il peut s'étendre sur une durée minimale de 6 mois et une durée maximale de 3 ans. 
+
+Pouvez-vous me donner plus de détails sur le contexte ou la situation pour une réponse plus précise ?"
+2026-12-21T22:24:40,0,D05,documents,0,42,0,1,0,,,174,94,20.248,"Je ne sais pas. 
+
+Le montant du dépôt de garantie peut varier selon les régions et les conventions collectives. Il est généralement équivalent à plusieurs mois de loyer, mais il n'y a pas de montant maximum fixé par la loi en France. 
+
+Pour obtenir des informations précises, il serait utile de vous renseigner auprès de votre mairie ou d'un professionnel du droit immobilier."
+2026-12-21T22:24:53,0,D06,documents,0,42,0,1,0,,,176,60,12.515,"Je ne sais pas. 
+
+Le montant maximum du dépôt de garantie pour un logement meublé peut varier selon la région et le type de logement. Il est recommandé de vous renseigner auprès de votre bailleur ou de la mairie de votre ville."
+2026-12-21T22:25:17,0,D07,documents,0,42,0,0,0,,,188,116,24.548,"Le propriétaire doit rendre le dépôt de garantie dans un délai de 15 jours suivant la remise de l'état des lieux de sortie, sauf accord contraire mentionné dans le bail. Si des dégradations sont constatées, le propriétaire doit justifier de ces dégradations et de leur montant. Si un accord est rapidement trouvé, le délai peut être allongé. Si un accord ne peut pas être trouvé, le locataire peut faire appel à un expert pour établir le montant des dégradations."
+2026-12-21T22:25:38,0,D08,documents,0,42,0,0,0,,,174,103,20.795,"Il est possible de payer le dernier mois de loyer avec le dépôt de garantie, mais cela dépend de plusieurs facteurs, notamment des conditions de votre bail. 
+
+Pour être sûr, il serait préférable de vérifier :
+
+1. Les conditions spécifiques de votre bail.
+2. Les termes de votre accord de location.
+
+Si vous ne trouvez pas d'informations claires, contactez directement votre propriétaire ou votre bailleur pour obtenir des précisions."
+2026-12-21T22:26:08,0,D09,documents,0,42,0,0,0,,,172,151,30.082,"Le préavis pour quitter un logement meublé dépend généralement du type de bail que vous avez signé. Pour les baux courts (moins d'un an), un préavis de 15 jours est souvent exigé. Pour les baux plus longs, un préavis de 30 jours est courant.
+
+Cependant, il est important de vérifier les conditions spécifiques de votre bail, qui peuvent varier. Pour plus de précisions, consultez votre bail ou contactez votre bailleur.
+
+Si vous ne trouvez pas d'informations claires, il est recommandé de contacter un avocat spécialisé en droit immobilier ou un conseiller juridique."
+2026-12-21T22:26:19,0,D10,documents,0,42,0,1,0,,,171,42,10.647,"Je ne sais pas. 
+
+Pour obtenir cette information, je vous recommande de vous renseigner sur le site officiel de Loca-Pass ou de contacter directement leur service client."
+2026-12-21T22:26:44,0,D11,documents,0,42,0,1,0,,,171,89,25.03,"Je ne sais pas. 
+
+Le montant minimum de la gratification de stage peut varier selon les conventions collectives applicables et les accords entre l'employeur et l'étudiant. Il est recommandé de vous renseigner auprès de l'Urssaf ou de la Caisse des Allocations Familiales de votre région, ou de consulter la convention collective applicable au secteur d'activité concerné."
+2026-12-21T22:27:13,0,D12,documents,0,42,0,0,0,,,178,127,28.964,"Un étudiant étranger non européen peut travailler en France pour un maximum de 24 heures par semaine pendant les périodes de vacances scolaires et 12 heures par semaine pendant les périodes de cours. 
+
+Il peut travailler jusqu'à 180 jours par an, ce qui correspond approximativement à 6 mois.
+
+Pour plus de précisions, il est recommandé de se renseigner auprès de l'ambassade de France ou du consulat de votre pays, ou de la direction des ressources humaines de votre établissement d'enseignement."
+2026-12-21T22:27:36,0,D13,documents,0,42,0,0,0,,,181,106,23.187,"Le salaire minimum pour un apprenti de 18 à 20 ans en première année est fixé à 725,53 euros nets mensuels, selon la convention collective applicable à votre secteur d'activité. Cependant, ce montant peut varier selon les branches professionnelles.
+
+Pour connaître la convention collective exacte applicable à votre secteur, il est recommandé de consulter le site du Ministère du Travail ou de contacter un conseiller Pôle emploi."
+2026-12-21T22:27:52,0,D14,documents,0,42,0,1,0,,,172,73,16.066,"Je ne sais pas. 
+
+L'aide à la mobilité Parcoursup peut varier selon les situations individuelles. Pour connaître le montant exact, il serait préférable de vous référer au site officiel de Parcoursup ou de contacter directement l'administration de l'établissement concerné."
+2026-12-21T22:28:11,0,D15,documents,0,42,0,1,0,,,176,83,18.781,"Je ne sais pas. 
+
+Le montant de l'aide au mérite peut varier selon les établissements d'enseignement et les critères d'éligibilité. Pour obtenir des informations précises, il est recommandé de contacter directement l'établissement d'enseignement où vous êtes inscrit ou le service des bourses et aides financières."
+2026-12-21T22:28:28,0,D16,documents,0,42,0,0,0,,,174,80,16.997,"Le montant maximal d'un prêt étudiant garanti par l'État peut varier selon les années et les conditions. Pour obtenir les informations les plus actualisées, il serait préférable de vous renseigner directement auprès de la Caisse des Études ou sur le site de l'Agence universitaire de la Francophonie (AUF)."
+2026-12-21T22:28:47,0,D17,documents,0,42,0,1,0,,,171,90,19.673,"Je ne sais pas. 
+
+Le montant de l'aide Mobili-Jeune peut varier selon les conditions et les situations individuelles. Pour obtenir des informations précises, il est recommandé de vous renseigner auprès du Centre Régional d'Information sur l'Insertion et l'Emploi (CRIIE) le plus proche de chez vous ou sur le site internet de Pôle Emploi."
+2026-12-21T22:29:13,0,D18,documents,0,42,0,0,0,,,169,133,25.999,"Le montant du salaire minimum pour un volontaire en service civique est fixé par la loi et peut varier selon les régions et les missions. En 2023, le salaire minimum pour le service civique est de 965,67 euros nets par mois.
+
+Cependant, ce montant peut être augmenté en fonction des missions et des secteurs d'activité. Pour avoir le montant exact, il serait préférable de se renseigner auprès de l'Agence Nationale du Service Civique (ANSC) ou de la structure qui accueille le volontaire."
+2026-12-21T22:29:28,0,D19,documents,0,42,0,0,1,,,165,73,14.757,"Un étudiant peut bénéficier du RSA (Revenu de Solidarité Active) s'il répond aux conditions d'attribution. Pour en savoir plus, peux-tu me donner plus de détails sur ta situation, comme ton revenu, ton statut (étudiant à temps plein, alternant, etc.) et ta situation familiale ?"
+2026-12-21T22:29:45,0,D20,documents,0,42,0,0,0,,,176,79,16.649,"L'état des lieux fait à l'amiable entre vous et le propriétaire ne devrait pas entraîner de frais supplémentaires. Cependant, si vous avez des doutes sur les modalités exactes, il serait bon de vérifier votre bail et, si nécessaire, de consulter un avocat ou un centre de conseil en droit du logement."
+2026-12-21T22:30:40,0,M01,multi,0,42,0,0,0,,,192,301,55.226,"Le salaire minimum pour un apprenti en France est fixé par convention collective. Pour la convention des apprentis, le salaire minimum est généralement égal à 75% du SMIC horaire pour les apprentis de moins de 18 ans, et 80% du SMIC horaire pour les apprentis de 18 ans et plus.
+
+En 2023, le SMIC horaire brut est de 11,67 €. Donc, pour un apprenti de 19 ans, le salaire minimum serait de 9,33 €/heure.
+
+Concernant la prime d'activité, elle est généralement accordée aux personnes en situation de précarité ou de faible revenu. Cependant, elle n'est pas accordée aux personnes qui perçoivent des revenus de travailleur indépendant ou des revenus supérieurs à un certain seuil (environ 17 000 € brut par an pour un célibataire).
+
+Pour connaître précisément votre éligibilité à la prime d'activité, il serait utile de vérifier vos revenus annuels estimés et de vous renseigner auprès de Pôle emploi ou d'un conseiller en économie sociale et familiale (CESF).
+
+Si vous souhaitez plus de détails sur vos droits, je vous recommande de contacter Pôle emploi directement."
+2026-12-21T22:31:13,0,M02,multi,0,42,1,0,0,,,205,162,32.515,"Pour un studio meublé, le préavis dépend de la durée du bail :
+
+- Si le bail est pour une durée déterminée (par exemple, 6 mois), le préavis est généralement égal à la durée du bail ou à un mois de loyer, quel que soit le terme.
+
+- Si le bail est tacitement renouvelé, le préavis est d'un mois de loyer.
+
+Concernant le dépôt de garantie, si l'état des lieux est conforme, vous pouvez récupérer votre dépôt de garantie dans un délai de 2 mois à compter de la fin du bail.
+
+Pour plus de précisions, consultez votre bail ou contactez un notaire ou un avocat spécialisé en droit immobilier."
+2026-12-21T22:31:53,0,M03,multi,0,42,0,0,0,,,197,217,40.758,"Il est préférable de contacter rapidement votre préfecture ou votre sous-préfecture pour demander une carte d'identité provisoire (carte de sejour). Cependant, le délai de fabrication peut être d'une dizaine de jours.
+
+Si vous avez moins de temps, vous pouvez envisager les solutions suivantes :
+
+1. **Passeport** : Si vous en avez un, vous pouvez l'utiliser comme preuve d'identité.
+2. **Carte d'habilitation** : Si vous êtes en situation régulière, vous pouvez obtenir une carte d'habilitation à circuler.
+3. **Carte d'électeur** : Si vous en avez une, elle peut être utilisée comme preuve d'identité.
+4. **Carte de santé** : Elle peut également servir de preuve d'identité.
+
+Il est recommandé de contacter immédiatement votre préfecture pour connaître les options disponibles et les délais d'attente."
+2026-12-21T22:32:32,0,M04,multi,0,42,0,0,0,,,186,199,38.384,"Pour déterminer la gratification minimum que vous devez recevoir pour un stage de 147 heures en janvier, nous devons connaître le taux horaire minimal applicable pour les stages en entreprise en France. 
+
+Le taux horaire minimal pour un stage en entreprise est de 9,77 € brut par heure pour 2023 (cette valeur peut changer chaque année).
+
+Pour calculer votre gratification, multipliez ce taux horaire par le nombre d'heures effectuées :
+
+9,77 €/heure * 147 heures = 1448,19 €
+
+Cependant, il est important de vérifier si votre entreprise a un accord d'entreprise ou un accord de branche qui pourrait modifier ce taux horaire minimal.
+
+Si vous souhaitez être certain, il serait judicieux de vous renseigner auprès de votre employeur ou de votre conseiller étudiant."
+2026-12-21T22:33:07,0,M05,multi,0,42,0,0,0,,,194,178,35.051,"L'état des lieux d'entrée ne doit pas excéder 10 € par mètre carré loué, selon la loi ALUR.
+
+Calculons : 25 m² x 10 €/m² = 250 €
+
+Cependant, cetmontant maximal n'est valable que si le bail est pour un logement principalement réservé au logement d'une personne ou d'une famille. Si le logement est loué pour une autre activité, le montant peut être différent.
+
+Dans tous les cas, 170 € paraissent excessifs.
+
+Je vous recommande de vérifier avec l'agence et de vous assurer que le montant respecte la loi. Si nécessaire, contactez un avocat ou un centre de mediations locaux pour obtenir des conseils."
+2026-12-21T22:33:33,0,M06,multi,0,42,0,0,0,,,189,129,26.332,"Pour les étudiants non européens en France, la réglementation sur le travail est strict. En général, vous êtes autorisé à travailler 20 heures par semaine pendant la période scolaire.
+
+Cependant, cette limite peut varier selon votre statut et la nature de vos études. Il est important de vérifier les conditions spécifiques de votre visa ou de votre titre de séjour.
+
+Pour avoir des informations précises et adaptées à votre situation, je vous recommande de vous renseigner auprès de l'administration française compétente ou de votre établissement d'enseignement."
+2026-12-21T22:34:11,0,M07,multi,0,42,0,0,0,,,195,186,37.913,"Le préavis court généralement jusqu'à la fin du mois de l'année dans laquelle il a été donné, puis jusqu'à la fin du mois suivant, et ainsi de suite. 
+
+Donc, si vous avez donné votre préavis le 5 septembre, il court jusqu'au 31 décembre de la même année, puis jusqu'au 30 ou 31 mars de l'année suivante, selon le mois où vous quittez.
+
+Pour être précis, voici la date exacte :
+
+- Du 5 septembre 2023 au 31 décembre 2023
+- Du 1 janvier 2024 au 30 mars 2024
+
+Vérifiez cependant avec votre bail ou le propriétaire pour vous assurer de la date exacte, car certaines situations spécifiques peuvent exister."
+2026-12-21T22:34:50,0,M08,multi,0,42,0,0,0,,,201,193,39.415,"Pour déterminer les aides au logement dont vous pourriez bénéficier, il faudrait connaître votre situation fiscale (statut de déclarant unique ou couple) et votre situation administrative (statut d'étudiant ou non). 
+
+Cependant, étant donné que vous êtes en contrat d'apprentissage, vous pouvez éventuellement être éligible à l'Aide Personnalisée au Logement (APL). 
+
+Pour obtenir ces informations, il est recommandé de :
+
+1. Contacter le Centre Régional d'Information sur l'Habitat (CRMH) de votre région.
+2. Vous rendre sur le site de l'Assurance Maladie pour vérifier votre éligibilité.
+3. Contacter le service logement de votre mairie.
+
+Il est également possible de remplir un simulateur en ligne pour avoir une idée plus précise de vos droits."
+2026-12-21T22:35:22,0,M09,multi,0,42,0,0,0,,,199,145,31.032,"Oui, vous pouvez cumuler votre bourse d'études avec un job étudiant. Cependant, il existe des limitations concernant le nombre d'heures de travail autorisées par an.
+
+Pour les étudiants boursiers étrangers non européens, le nombre d'heures de travail autorisées par an est généralement de 150 à 200 heures, selon les conditions de votre bourse et les décisions de l'administration.
+
+Pour obtenir des informations précises, il est recommandé de vous renseigner auprès de l'administration de votre bourse d'études ou de votre établissement d'enseignement."
+2026-12-21T22:35:47,0,M10,multi,0,42,0,1,0,,,190,116,25.732,"Il n'existe pas de dispositif d'aide directe au dépôt de garantie au niveau national. Cependant, certaines villes ou régions peuvent proposer des aides spécifiques. Pour connaître les aides locales, il serait utile de :
+
+1. Contacter votre mairie.
+2. Visiter le site web de votre région.
+3. Consulter le site de l'ANAH (Agence Nationale pour l'Habitat et l'Urbanisme) pour des informations générales.
+
+Je ne sais pas."
+2026-12-21T22:36:03,0,S01,sans_reponse,0,42,0,0,0,,,172,64,15.488,"Les horaires d'ouverture de la CAF peuvent varier selon les agences. Pour connaître les horaires précis de l'agence de Lyon, il serait préférable de consulter le site internet de la CAF ou de contacter directement l'agence par téléphone."
+2026-12-21T22:36:18,0,S02,sans_reponse,0,42,1,1,0,,,169,64,15.592,"Je ne sais pas. 
+
+Pour obtenir cette information, je vous recommande de vous rendre sur le site officiel du CROUS Bordeaux ou de contacter directement le CROUS local. Ils pourront vous fournir les détails les plus récents sur la disponibilité des logements."
+2026-12-21T22:36:44,0,S03,sans_reponse,0,42,1,1,0,,,177,118,25.775,"Je ne sais pas. 
+
+Le montant de la bourse sur critères sociaux peut varier selon les années et les politiques en place. Pour obtenir les informations les plus récentes et précises, je vous recommande de vous renseigner auprès de l'Assurance Maladie ou de la Direction de l'Action Fiscale et des Finances Publiques (DAFFP). Vous pouvez également consulter le site du ministère de l'Éducation nationale ou contacter directement votre établissement d'enseignement."
+2026-12-21T22:37:14,0,S04,sans_reponse,0,42,1,1,0,,,176,145,29.469,"Je ne sais pas.
+
+Cette information n'est pas disponible car la prime d'activité n'est plus en vigueur depuis 2017. Les remplaçants de la prime d'activité, comme l'allocation de solidarité aux personnes âgées (ASPA) ou l'allocation d'égalité des chances (AEC), ont des critères différents. 
+
+Pour obtenir des informations précises sur les aides étudiantes en vigueur en 2025, je vous recommande de vous renseigner auprès de la CAF (Centrale d'Action Familiale) ou de la MSA (Mutualité Sociale Agricole) selon votre situation."
+2026-12-21T22:37:29,0,S05,sans_reponse,0,42,1,1,0,,,181,74,15.747,"Je ne sais pas. 
+
+Pour obtenir cette information, il serait préférable de contacter directement la mairie de Nantes ou de consulter leur site web officiel. Vous pouvez également vous renseigner auprès du service des passeports et des cartes d'identité de la préfecture de Loire-Atlantique."
+2026-12-21T22:37:41,0,A01,ambigu,0,42,1,0,1,,,164,53,11.442,"Combien de préavis vous devez donner dépend de votre contrat de travail. Pourriez-vous me donner plus de détails sur votre situation, comme le type de contrat que vous avez (CDI, CDD, intérimaire, etc.) ?"
+2026-12-21T22:38:10,0,A02,ambigu,0,42,0,0,0,,,166,158,28.786,"Pour déterminer combien vous pourriez toucher d'APL (Aide Personnalisée au Logement), il faudrait connaître plusieurs informations :
+
+- Votre situation familiale
+- Vos revenus
+- Le nombre de parts fiscales
+- Le montant du loyer ou du prix de vente de l'habitation
+- La composition de votre foyer
+
+Pour obtenir une estimation précise, vous pouvez :
+
+1. Utiliser le simulateur en ligne sur le site de la CAF (Centre d'Action Familiale).
+2. Contacter directement la CAF de votre région.
+3. Consulter un conseiller en insertion sociale.
+
+Ces informations vous aideront à obtenir une estimation plus précise."
+2026-12-21T22:38:31,0,A03,ambigu,0,42,1,0,1,,,167,108,21.042,"Pour connaître votre salaire d'apprenti, j'ai besoin de plus d'informations. Par exemple, quel est le SMIC applicable dans votre région, quel est le niveau d'apprentissage (1re, 2e, 3e année) et quel est l'accord d'entreprise qui s'applique ? 
+
+Si vous ne disposez pas de ces informations, vous pouvez consulter le site du ministère du Travail ou contacter votre employeur pour obtenir ces détails."
+2026-12-21T22:38:54,0,A04,ambigu,0,42,0,1,0,,,163,124,23.056,"Je ne sais pas. 
+
+Pour connaître le coût exact de votre carte, il serait utile de préciser quel type de carte vous faites référence (carte d'identité, carte grise, carte bancaire, etc.). De plus, le coût peut varier en fonction du type de carte et de la situation personnelle. 
+
+Si vous vous référez à la carte d'identité ou la carte de Sécurité sociale, vous pouvez consulter le site du ministère de l'Intérieur ou du ministère des Solidarités et de la Santé."
+2026-12-21T22:39:11,0,A05,ambigu,0,42,1,0,1,,,163,88,16.987,"Pour déterminer si vous avez droit à une bourse, il faut connaître plusieurs informations :
+
+- Votre statut (étudiant, alternant, etc.)
+- Votre situation familiale
+- Vos revenus
+- Votre lieu de résidence
+- Le type d'établissement d'enseignement où vous étudiez
+
+Pourriez-vous me donner plus de détails sur votre situation ?"
+2026-12-22T13:34:04,1,D01,documents,0,42,0,1,0,1,0,970,6,58.822,Je ne sais pas.
+2026-12-22T13:35:49,1,D02,documents,0,42,0,1,0,1,0,2196,6,105.026,Je ne sais pas.
+2026-12-22T13:36:59,1,D03,documents,0,42,1,0,0,1,1,1533,23,69.716,[1] La photo d'identité doit avoir été prise il y a moins de 6 mois.
+2026-12-22T13:38:29,1,D04,documents,0,42,0,0,0,1,1,1897,22,89.559,[1] La durée d'un bail mobilité est de 1 à 10 mois.
+2026-12-22T13:40:11,1,D05,documents,0,42,1,0,0,1,1,2117,40,102.35,"[1] Le montant du dépôt de garantie ne doit pas dépasser 1 mois de loyer (hors charges), et il doit être indiqué dans le bail."
+2026-12-22T13:42:12,1,D06,documents,0,42,1,0,0,1,1,2314,40,120.363,"[2] Le montant du dépôt de garantie ne doit pas dépasser 2 mois de loyer (hors charges), et il doit être indiqué dans le bail."
+2026-12-22T13:43:22,1,D07,documents,0,42,1,0,0,1,1,1909,44,70.367,"Selon le passage [5], si l'état des lieux de sortie montre des dégradations, le délai pour que le propriétaire rende le dépôt de garantie est de 2 mois."
+2026-12-22T13:44:35,1,D08,documents,0,42,1,0,0,1,1,1472,36,72.469,"Non, le locataire ne peut pas payer son dernier mois de loyer avec le dépôt de garantie. C'est illégal [1][2][3]."
+2026-12-22T13:45:37,1,D09,documents,0,42,1,0,0,1,1,1377,32,62.832,"[1] [2]
+
+Le délai de préavis en cas de départ du locataire d'un logement meublé est de 1 mois."
+2026-12-22T13:46:46,1,D10,documents,0,42,1,0,0,1,1,1550,25,68.96,[1] L'avance Loca-Pass ne peut pas dépasser 1 200 €.
+2026-12-22T13:48:14,1,D11,documents,0,42,1,0,0,1,1,1904,28,87.514,"[1] [2] Le montant minimum de la gratification de stage par heure est de 4,50 €."
+2026-12-22T13:49:16,1,D12,documents,0,42,1,0,0,1,1,1385,30,61.924,"Selon le passage [4], un étudiant étranger non européen peut travailler 964 heures par an maximum en France."
+2026-12-22T13:51:20,1,D13,documents,0,42,1,0,0,1,0,2498,50,123.787,"Selon le passage [1], le salaire minimum d'un apprenti de 18 à 20 ans en 1re année est de 43 % du Smic, soit 815,86 €."
+2026-12-22T13:52:11,1,D14,documents,0,42,1,0,0,1,1,1136,27,50.739,[2] L'aide à la mobilité Parcoursup a un montant de 500 €.
+2026-12-22T13:52:50,1,D15,documents,0,42,1,0,0,1,1,879,42,39.62,[1] Le montant annuel de l'aide est de 900 €. Elle est versée de septembre à juin en 10 mensualités de 90 €.
+2026-12-22T13:53:38,1,D16,documents,0,42,1,0,0,1,1,1052,30,47.659,[1] Le montant du prêt étudiant garanti par l'État peut aller jusqu'à 20 000 €.
+2026-12-22T13:54:42,1,D17,documents,0,42,1,0,0,1,1,1286,63,63.746,Le montant de l'aide Mobili-Jeune varie de 10 € minimum par mois à 100 € maximum par mois. Le montant total versé par an ne peut pas dépasser 1100 € sur 11 mensualités [1].
+2026-12-22T13:55:40,1,D18,documents,0,42,0,1,0,1,1,1347,9,57.916,Je ne sais pas. [3]
+2026-12-22T13:56:48,1,D19,documents,0,42,1,0,0,1,1,1429,48,68.239,"Non, un étudiant ne peut pas percevoir le RSA sous certaines conditions [1]. Seul un étudiant jeune actif ou parent isolé peut y prétendre, et encore sous certaines conditions [1]."
+2026-12-22T13:57:59,1,D20,documents,0,42,1,0,0,1,0,1554,30,71.167,"Non, le propriétaire ne peut pas vous faire payer l'état des lieux fait à l'amiable entre vous [1, 4]."
+2026-12-22T13:59:03,1,M01,multi,0,42,0,0,0,1,1,1269,73,64.16,"Votre salaire minimum en tant qu'apprenti en 2e année est de 873,48 € brut mensuel [4]. Vous pouvez bénéficier de la prime d'activité si vous remplissez les conditions énumérées [3], notamment avoir une activité professionnelle suffisamment rémunérée [3]."
+2026-12-22T14:00:40,1,M02,multi,0,42,1,0,0,1,1,1762,102,96.295,"[1] [2] [3] [4]
+
+Pour un bail d'habitation meublé, vous devez respecter un délai de préavis qui peut être de 1 ou 3 mois. Si l'état des lieux de sortie est conforme à l'état des lieux d'entrée, le propriétaire doit vous reverser le dépôt de garantie dans un délai maximum de 1 mois à partir du jour où vous avez rendu les clés du logement."
+2026-12-22T14:03:05,1,M03,multi,0,42,0,1,0,1,1,2220,225,144.719,"Je ne sais pas. 
+
+Selon les informations fournies, il n'est pas possible d'obtenir une carte d'identité en urgence [3]. Vous devrez donc vous tourner vers la demande d'un passeport en urgence.
+
+Pour un passeport en urgence, vous devrez fournir les documents suivants :
+- Justificatif de nationalité française en cas de situation particulière
+- Pièce d'identité du représentant légal
+- Justificatif de domicile
+- 1 photo d'identité de moins de 6 mois et conforme aux normes
+- 90 € en espèce, mandat, chèque ou carte bancaire (selon les consulats)
+- Tout document justifiant l'urgence du déplacement
+
+N'oubliez pas que le délai de traitement peut être plus long que ce que vous avez de temps. Il est recommandé de contacter le service consulaire le plus proche pour obtenir des informations précises et pour savoir si une urgence peut être prise en compte."
+2026-12-22T14:04:59,1,M04,multi,0,42,1,0,0,1,0,2120,102,114.343,"Selon les informations fournies, pour janvier où vous avez effectué 147 heures, vous devez recevoir une gratification minimale de :
+
+147 heures x 4,50 €/heure = 661,50 €
+
+Cette somme correspond au lissage du montant total de la gratification, qui est de 1 984,50 € pour le total des 3 mois, comme indiqué dans le passage [4]."
+2026-12-22T14:07:53,1,M05,multi,0,42,1,0,0,1,1,2650,170,174.27,"Selon les informations fournies dans les passages [1], [2] et [3], vous devez payer au maximum 75,75 €. Voici le calcul :
+
+- La moitié des frais facturés est égale à 170 € / 2 = 85 €
+- Le montant maximum imputable au locataire est égal à 25 x 3,03 € = 75,75 €
+
+Donc, vous devez payer 75,75 € (car 75,75 € est inférieur à 85 €) et le propriétaire doit payer la somme restante, soit 94,25 € (obtenu par 170 € - 75,75 €)."
+2026-12-22T14:09:21,1,M06,multi,0,42,0,0,0,1,1,1707,41,87.57,"Oui, vous dépassez la limite autorisée [1]. Un étudiant non européen peut travailler 964 heures par an maximum sans demander d'autorisation de travail."
+2026-12-22T14:10:58,1,M07,multi,0,42,1,0,0,1,1,2059,21,96.447,"[1] [2]
+
+Le préavis court jusqu'au 5 décembre à minuit."
+2026-12-22T14:12:58,1,M08,multi,0,42,0,0,0,1,1,2040,147,120.079,"Basé sur les informations fournies, vous pouvez demander l'aide Mobili-Jeune [1] car vous avez moins de 30 ans, êtes en contrat d'apprentissage dans une entreprise privée non agricole et payez un loyer de 450 €.
+
+N'oubliez pas de vérifier si vous remplissez également les autres conditions mentionnées [2], notamment le montant de votre salaire mensuel brut qui doit être inférieur ou égal à 2 276,82 €.
+
+Pour faire votre demande, vous pouvez utiliser le formulaire de demande d'accompagnement social auprès d'Action logement [3]."
+2026-12-22T14:14:11,1,M09,multi,0,42,0,1,0,1,0,1395,84,72.696,"Je ne sais pas. 
+
+Cependant, pour obtenir des informations précises sur le cumul de la bourse avec un emploi et la limitation horaire, vous devriez consulter le site du ministère de l'Enseignement supérieur, de la Recherche et de l'Innovation ou contacter directement l'administration de votre établissement d'enseignement."
+2026-12-22T14:15:54,1,M10,multi,0,42,0,0,0,1,1,1698,141,103.736,"[1] Selon les informations fournies, si vous avez de faibles revenus, vous pouvez bénéficier d'une aide pour payer le dépôt de garantie. Cette aide peut prendre la forme d'une avance Loca-Pass attribuée par Action logement, ou d'une aide attribuée par le fonds de solidarité pour le logement (FSL). Cependant, le montant exact de l'aide dépend de vos revenus et de votre situation personnelle. Je vous recommande de contacter Action logement ou le fonds de solidarité pour le logement pour obtenir plus de détails sur les montants disponibles."
+2026-12-22T14:17:22,1,S01,sans_reponse,0,42,1,1,0,,1,1799,48,87.974,Je ne sais pas. Les horaires d'ouverture de la CAF ne sont pas mentionnés dans les passages fournis. Vous pouvez contacter la CAF de Lyon par téléphone pour obtenir ces informations [4].
+2026-12-22T14:18:43,1,S02,sans_reponse,0,42,1,1,0,,,1789,6,80.874,Je ne sais pas.
+2026-12-22T14:19:34,1,S03,sans_reponse,0,42,1,1,0,,,1043,60,50.259,"Je ne sais pas. Le montant de la bourse sur critères sociaux en 2030 n'est pas mentionné dans les informations fournies. Les montants actuels sont disponibles, mais il n'y a pas de données sur l'évolution future des bourses."
+2026-12-22T14:20:29,1,S04,sans_reponse,0,42,1,1,0,,,1331,6,55.231,Je ne sais pas.
+2026-12-22T14:22:11,1,S05,sans_reponse,0,42,1,1,0,,,2039,60,101.677,Je ne sais pas. Le délai pour l'obtention d'une carte d'identité peut varier en fonction de nombreux facteurs et ne est pas mentionné dans les passages fournis. Vous pouvez contacter la mairie de Nantes directement pour obtenir cette information.
+2026-12-22T14:23:27,1,A01,ambigu,0,42,0,1,0,1,0,1409,97,76.031,"Je ne sais pas. 
+
+Le nombre de préavis à donner dépend du type de bail et de la situation des colocataires. Pour un bail individuel, vous devez donner un préavis à chaque colocataire [3]. Pour un bail commun, le propriétaire peut adresser son préavis à un seul colocataire si le bail contient une clause de solidarité, ou à chaque colocataire s'il n'y a pas de clause de solidarité [5]."
+2026-12-22T14:24:59,1,A02,ambigu,0,42,0,1,0,1,,1625,94,92.6,"Je ne sais pas. Le montant de l'APL dépend de nombreux facteurs tels que vos revenus, le montant de votre loyer et votre situation personnelle. Pour connaître le montant exact, il vous faudra faire une demande d'APL et la traiter par le Centre d'Action Familiale (CAF) ou la Mutuelle des Services Agricoles (MSA) en fonction de votre situation."
+2026-12-22T14:27:07,1,A03,ambigu,0,42,0,0,0,1,,1862,242,127.961,"Le salaire d'apprenti peut varier en fonction de plusieurs facteurs. Selon les informations fournies, voici les montants potentiels :
+
+- Pour un apprenti âgé de 16 à 17 ans, le salaire est exonéré de cotisations salariales dans la limite de 79 % du Smic (soit environ 1 499 €).
+- Pour un apprenti âgé de 18 ans ou plus, le salaire est exonéré de cotisations salariales dans la limite de 50 % du Smic (soit environ 948,68 €).
+
+Il est important de noter que ces montants peuvent être majorés si un accord collectif applicable dans l'entreprise fixe une rémunération minimale plus élevée. De plus, les avantages en nature (nourriture ou logement) ne peuvent être retenus que dans la limite de 75 % du salaire.
+
+Pour obtenir un montant précis, il serait utile de connaître votre âge et les conditions spécifiques de votre contrat d'apprentissage."
+2026-12-22T14:28:06,1,A04,ambigu,0,42,0,1,0,,,1266,40,58.644,"Je ne sais pas. Pourriez-vous préciser de quel type de carte vous parlez ? Par exemple, une carte de séjour, une carte d'identité, ou une autre ?"
+2026-12-22T14:29:04,1,A05,ambigu,0,42,0,1,0,1,1,1124,74,57.929,"Je ne sais pas. Pour déterminer si vous avez droit à la bourse, il faudrait connaître votre situation personnelle, notamment votre nationalité, vos revenus, et si vous êtes inscrit dans un cursus de formation admissible. Pour plus d'informations, consultez le site [1] mentionné dans les passages."
+2026-12-22T15:20:18,2,M01,multi,0,42,0,0,1,1,0,4218,259,304.861,"Selon les informations fournies, pour un apprenti de 19 ans en 2e année, le salaire minimum est de 51 % du Smic, soit 967,65 €. Cependant, si l'employeur applique une convention collective plus favorable, le salaire peut être majoré de 15 points, passant à 66 % du Smic, soit 1 157,38 €.
+
+En ce qui concerne la prime d'activité, elle est généralement destinée aux personnes en situation de précarité et n'est pas liée directement au statut d'apprenti. Pour en bénéficier, il faudrait vérifier vos revenus et votre situation familiale. Si vous souhaitez en savoir plus sur la prime d'activité, je peux chercher davantage d'informations à ce sujet.
+
+Pouvez-vous me confirmer si vous êtes en situation de précarité et si vous avez besoin de plus de détails sur la prime d'activité ? [2]"
+2026-12-22T15:53:11,2,M01,multi,1,43,0,0,1,1,0,4218,205,391.618,"Selon les informations fournies, pour un apprenti de 19 ans en 2e année, le salaire minimum est de 51 % du Smic, soit 967,65 €. Cependant, si l'employeur applique une convention collective plus favorable, le salaire peut être majoré de 15 points, passant à 66 % du Smic.
+
+En ce qui concerne la prime d'activité, elle est généralement versée aux personnes qui ont des revenus modestes. Comme vous êtes apprenti, vos revenus sont généralement bas, ce qui pourrait vous rendre éligible. Pour obtenir une estimation précise, il faudrait connaître votre revenu mensuel. Pourriez-vous me donner votre revenu mensuel ?"
+2026-12-22T15:57:46,2,M01,multi,2,44,0,0,0,1,1,4136,211,274.469,"Selon les informations fournies, pour une deuxième année d'apprentissage, le salaire minimum est de 739,97 € par mois si vous avez 18 à 20 ans. Cependant, ce montant peut être majoré si un accord collectif applicable dans votre entreprise fixe une rémunération minimale plus élevée.
+
+En ce qui concerne la prime d'activité, elle est généralement accordée aux personnes qui ont un revenu inférieur à un certain seuil. Pour un jeune de 19 ans, ce seuil est généralement plus élevé que pour un adulte. Pour obtenir plus de précisions sur votre éligibilité, je vous recommande de consulter le site du Centre Pompidou ou de contacter directement Pôle Emploi.
+
+[2], [3]"
+2026-12-22T16:00:56,2,M02,multi,0,42,1,0,0,1,0,3372,213,190.234,"Selon les informations fournies :
+
+1. Le délai de préavis en cas de départ du locataire d'un logement meublé est de 1 mois [1, 2].
+
+2. Pour récupérer ton dépôt de garantie si l'état des lieux est conforme, il n'y a pas de délai spécifique mentionné. Cependant, il est généralement recommandé de demander la restitution du dépôt de garantie dans les 30 jours après la fin du bail [3, 4].
+
+N'hésite pas à vérifier les termes de ton bail pour des informations précises concernant la restitution du dépôt de garantie.
+
+Si tu as d'autres questions ou besoin d'aide supplémentaire, n'hésite pas à me le faire savoir."
+2026-12-22T16:04:53,2,M02,multi,1,43,0,0,0,1,1,3799,247,236.911,"Selon les informations fournies :
+
+1. Le délai de préavis peut être de 1 ou 3 mois, selon la convention entre vous et le propriétaire [1].
+
+2. Si l'état des lieux de sortie est conforme à l'état des lieux d'entrée, le propriétaire doit vous reverser le dépôt de garantie dans le mois qui suit votre départ [2] et [4].
+
+Pour une récupération rapide du dépôt de garantie, assurez-vous que l'état des lieux de sortie se passe amiablement. Si ce n'est pas le cas, vous pouvez faire appel à un commissaire de justice, mais cela entraînera des frais partagés entre vous et le propriétaire [2] et [4].
+
+N'hésitez pas à demander plus de précisions si vous avez des questions supplémentaires !"
+2026-12-22T16:08:06,2,M02,multi,2,44,1,0,0,1,0,3372,234,192.447,"Selon les informations fournies :
+
+1. Le délai de préavis pour un départ d'un logement meublé est de 1 mois, quel que soit le terme du bail [1, 2].
+
+2. Pour récupérer ton dépôt de garantie si l'état des lieux est conforme, il n'y a pas de délai spécifique mentionné. Généralement, le propriétaire doit te rembourser le dépôt de garantie dans un délai raisonnable, typiquement dans les 15 jours après la fin du bail, sauf accord contraire dans le contrat de location [5].
+
+Cependant, il est recommandé de vérifier le contrat de location qui précise les modalités de remboursement du dépôt de garantie.
+
+Si tu as d'autres questions ou si tu souhaites plus de précisions, n'hésite pas à me le faire savoir."
+2026-12-22T16:12:48,2,M03,multi,0,42,0,0,0,1,0,3932,299,282.003,"Il n'est pas possible d'obtenir une carte d'identité en urgence. Vous devrez donc demander un passeport, qui peut être délivré en urgence sous certaines conditions.
+
+Voici les documents nécessaires pour demander un passeport en urgence :
+
+1. Justificatif de nationalité française en cas de situation particulière.
+2. Pièce d'identité du représentant légal (si mineur).
+3. Justificatif de domicile.
+4. 1 photo d'identité de moins de 6 mois et conforme aux normes.
+5. Timbre fiscal de 90 € (il s'achète en ligne).
+6. Tout document justifiant l'urgence du déplacement (par exemple, acte de décès, attestation d'hospitalisation).
+
+Pour plus d'informations sur la demande de passeport en urgence, vous pouvez contacter le consulat français le plus proche ou la préfecture si vous êtes en France.
+
+Si vous partez dans 10 jours, je vous recommande de contacter rapidement le service de passeports pour vérifier la disponibilité et les délais d'expédition."
+2026-12-22T16:17:49,2,M03,multi,1,43,0,0,0,1,0,3936,363,300.697,"Selon les informations fournies, il n'est pas possible d'obtenir une carte d'identité en urgence. Vous devrez donc demander un passeport. Voici les étapes à suivre :
+
+1. **Justificatif de nationalité française** : Si vous êtes dans une situation particulière (naissance à l'étranger de parents nés à l'étranger, etc.).
+2. **Pièce d'identité du représentant légal** : Si vous êtes mineur.
+3. **Justificatif de domicile** : Un document récent indiquant votre adresse.
+4. **1 photo d'identité de moins de 6 mois et conforme aux normes**.
+5. **Timbre fiscal de 90 €** : Il s'achète en ligne.
+6. **Tout document justifiant l'urgence du déplacement** : Par exemple, acte de décès, attestation d'hospitalisation.
+
+Vous avez 10 jours avant votre départ, donc il est recommandé de vous rendre au plus vite à un consulat français pour effectuer cette demande. N'oubliez pas que le délai de traitement peut varier selon les cas.
+
+Si vous êtes mineur, vous devrez apporter ces documents avec un représentant légal. Si vous êtes majeur, vous pouvez vous déplacer seul.
+
+Si vous avez besoin d'aide pour créer une checklist, n'hésitez pas à me le demander."
+2026-12-22T16:23:59,2,M03,multi,2,44,0,0,0,1,0,3932,528,370.729,"Il n'est pas possible d'obtenir une carte d'identité en urgence. Vous devrez donc demander un passeport. Voici les documents nécessaires selon votre situation :
+
+1. Si vous n'avez pas de passeport :
+   - Justificatif de nationalité française (si nécessaire)
+   - Timbre fiscal de 90 € (il s'achète en ligne)
+   - Tout document justifiant l'urgence du déplacement (par exemple, acte de décès, attestation d'hospitalisation)
+   - 1 photo d'identité de moins de 6 mois et conforme aux normes
+   - 1 justificatif de domicile
+
+2. Si vous avez une carte d'identité valide :
+   - Carte d'identité
+   - 1 justificatif de domicile
+   - 1 photo d'identité de moins de 6 mois et conforme aux normes
+   - Timbre fiscal de 90 € (il s'achète en ligne)
+   - Tout document justifiant l'urgence du déplacement (par exemple, acte de décès, attestation d'hospitalisation)
+
+3. Si vous avez une carte d'identité périmée depuis moins de 5 ans :
+   - Carte d'identité
+   - 1 justificatif de domicile
+   - 1 photo d'identité de moins de 6 mois et conforme aux normes
+   - Timbre fiscal de 90 € (il s'achète en ligne)
+   - Tout document justifiant l'urgence du déplacement (par exemple, acte de décès, attestation d'hospitalisation)
+
+4. Si vous avez une carte d'identité périmée depuis plus de 5 ans :
+   - 1 justificatif de domicile
+   - 1 photo d'identité de moins de 6 mois et conforme aux normes
+   - Si l'état civil de votre lieu de naissance est dématérialisé, il n'est pas nécessaire de fournir un acte de naissance.
+
+Il est recommandé de contacter votre préfecture ou consulat local pour obtenir plus d'informations et pour savoir si vous pouvez bénéficier d'un traitement d'urgence."
+2026-12-22T16:28:14,2,M04,multi,0,42,1,0,0,1,0,3643,286,254.04,"Selon les informations fournies, la gratification minimale pour un stage d'étudiant est de 4,50 € par heure de présence effective. 
+
+Pour janvier, vous avez effectué 147 heures. Le montant minimal que vous devez recevoir pour ce mois est donc de 147 heures multipliées par 4,50 € :
+
+147 heures * 4,50 €/heure = 661,50 €
+
+Cependant, l'employeur peut choisir de verser la gratification soit en fonction du nombre réel d'heures effectuées par mois, soit par lissage par mois de la totalité des heures effectuées durant le stage. Dans ce cas, le montant serait de 661,50 € pour janvier, 630,00 € pour février et 661,50 € pour mars, ce qui totalise 1 984,50 € pour les trois mois.
+
+Pour plus de précisions, je vous recommande de consulter la convention collective applicable à votre secteur d'activité ou de vous renseigner auprès de votre employeur. [3] [4]"
+2026-12-22T16:31:56,2,M04,multi,1,43,1,0,0,1,0,3643,230,222.719,"Selon les informations fournies, la gratification minimale pour un stage est de 4,50 € par heure de présence effective. Pour 147 heures effectuées en janvier, vous devez recevoir au minimum :
+
+147 heures × 4,50 €/heure = 661,50 €
+
+Cependant, l'organisme d'accueil peut choisir de verser la gratification soit en fonction du nombre réel d'heures effectuées par mois, soit par lissage par mois de la totalité des heures effectuées durant le stage. Dans ce cas, le montant pourrait être réparti comme suit pour janvier :
+
+- 661,50 € (réel) ou
+- 661,50 € (lissage, si le stage est de 3 mois)
+
+Vérifiez avec votre organisme d'accueil pour connaître leur méthode de calcul."
+2026-12-22T16:35:58,2,M04,multi,2,44,1,0,0,1,1,3643,278,241.11,"Selon les informations fournies, la gratification minimale pour un stage est de 4,50 € par heure de présence effective. 
+
+Pour janvier, vous avez effectué 147 heures. Le montant minimal que vous devez recevoir pour ce mois est donc :
+
+147 heures * 4,50 €/heure = 661,50 €
+
+Cependant, le versement peut se faire de deux manières :
+1. Selon le nombre réel d'heures effectuées par mois.
+2. Par lissage par mois de la totalité des heures effectuées durant le stage.
+
+Dans ce cas, le lissage serait de 1 984,50 € / 3 mois = 661,50 € par mois.
+
+N'oubliez pas que ces montants sont des montants minimums et que certains secteurs professionnels peuvent avoir des taux horaires plus élevés en fonction de la convention collective applicable.
+
+Si vous avez des questions supplémentaires ou si vous souhaitez une checklist pour cette démarche, n'hésitez pas à me le faire savoir. [1][3][4]"
+2026-12-22T16:36:50,2,M05,multi,0,42,1,0,0,0,,2158,129,52.291,"Selon les fiches officielles du Service-Public [F10696], le plafond des frais d'état des lieux pour un logement de 25 m² est de 75,75 €. Vous ne devriez donc payer au maximum que 75,75 € pour cet état des lieux."
+2026-12-22T16:37:45,2,M05,multi,1,43,1,0,0,0,,2158,154,55.076,"Selon les informations fournies, vous ne devriez pas débourser plus de 75,75 € pour l'état des lieux d'entrée, étant donné que la moitié des frais de 170 € est de 85 € et que le plafond pour une surface de 25 m² est de 75,75 € [1].
+
+[1] Fiche officielle Service-Public n°10696"
+2026-12-22T16:38:37,2,M05,multi,2,44,1,0,0,0,,2158,143,51.585,"Selon les informations fournies, vous ne devriez pas débourser plus de 75,75 € pour l'état des lieux d'entrée, étant donné que la moitié des frais (85 €) dépasse ce plafond pour un logement de 25 m². Vous pouvez vous référer à la fiche [F10696] pour plus de détails."
+2026-12-22T16:42:44,2,M06,multi,0,42,0,0,0,1,0,3737,254,247.678,"Selon les informations fournies, un étudiant non européen peut travailler 964 heures par an en France sans demander d'autorisation de travail. Cela représente environ 60% de la durée annuelle légale du travail.
+
+Tu travailles 20 heures par semaine pendant 52 semaines, ce qui donne un total de 10 400 heures par an. 
+
+Comme 10 400 heures est supérieur à la limite de 964 heures par an, tu dépasserais la limite autorisée sans une autorisation de travail.
+
+Je te recommande donc de contacter l'administration pour obtenir cette autorisation si tu souhaites continuer à travailler 20 heures par semaine.
+
+Si tu as d'autres questions ou besoin d'aide pour obtenir cette autorisation, n'hésite pas à me le faire savoir. [1-5]"
+2026-12-22T16:49:28,2,M06,multi,1,43,1,0,0,1,1,4045,564,403.684,"Selon les informations fournies, un étudiant non européen peut travailler en France sous certaines conditions. Voici les points clés :
+
+1. **Travail général** : Un étudiant non européen peut travailler jusqu'à 964 heures par an (60% de la durée légale du travail) sans demander d'autorisation de travail. Si tu dépasse cette limite, tu risques le retrait et le refus de renouvellement de ton titre de séjour.
+
+2. **Contrat d'apprentissage** : Si tu as été en France depuis plus d'un an, tu peux conclure un contrat d'apprentissage. Dans ce cas, l'employeur n'a pas à demander d'autorisation de travail. Si ton contrat est validé par l'opérateur de compétences (Opco) ou la Dreets, tu peux travailler au-delà des 964 heures.
+
+3. **Contrat de professionnalisation** : Si tu as été en France depuis plus d'un an, tu peux également conclure un contrat de professionnalisation. Pour travailler plus de 964 heures, l'employeur doit demander et obtenir une autorisation de travail.
+
+4. **Travail lié à tes études** : Si tes études comprennent une séquence de travail salarié (doctorant salarié, allocataire de recherche, etc.), tu peux travailler jusqu'à 964 heures par an sans autorisation de travail.
+
+5. **Travail pour 6 mois** : Si tu es venu pour 6 mois, tu peux travailler pendant tes études, mais la durée de travail autorisée est proportionnelle à la durée de tes études.
+
+En résumé, travailler 20 heures par semaine pendant 52 semaines (ce qui correspond à 1040 heures par an) dépasse la limite autorisée de 964 heures par an sans autorisation de travail. 
+
+Si tu souhaites travailler plus de 964 heures par an, il faudrait demander une autorisation de travail. 
+
+Pour plus d'informations, consulte les fiches officielles du Service-Public [1] et [5].
+
+Si tu as d'autres questions ou besoin d'aide pour la procédure, n'hésite pas à me le faire savoir."
+2026-12-22T16:54:44,2,M06,multi,2,44,1,0,0,1,0,4048,292,316.068,"Selon les informations fournies, un étudiant non européen peut travailler en France sous certaines conditions. En général, il peut travailler 964 heures par an sans demander d'autorisation de travail. Cependant, pour travailler plus de 964 heures, l'employeur doit demander et obtenir une autorisation de travail.
+
+Dans ton cas, tu travailles 20 heures par semaine pendant 52 semaines, ce qui correspond à environ 10400 heures par an. Cela dépasse donc la limite autorisée de 964 heures par an sans autorisation de travail.
+
+Il te faudrait donc demander une autorisation de travail pour pouvoir travailler plus de 964 heures par an. Pour cela, tu devras contacter l'employeur qui devra déposer une demande sur internet et accomplir une déclaration nominative auprès de la préfecture.
+
+Si tu as des questions supplémentaires ou si tu souhaites créer une checklist pour cette démarche, n'hésite pas à me le faire savoir."
+2026-12-22T16:55:30,2,M07,multi,0,42,1,0,0,0,,2169,93,45.304,"Votre préavis court jusqu'au 5 décembre 2023 à minuit [1].
+
+[1] Calculé en ajoutant 3 mois et 0 jours au 5 septembre 2023."
+2026-12-22T16:56:14,2,M07,multi,1,43,1,0,0,0,,2169,102,44.512,"Votre préavis court jusqu'au 5 décembre 2023 à minuit [1].
+
+[1] Calcul basé sur la réception de la lettre de préavis le 5 septembre 2023, avec un délai de 3 mois."
+2026-12-22T16:56:59,2,M07,multi,2,44,1,0,0,0,,2169,93,44.454,"Votre préavis court jusqu'au 5 décembre 2023 à minuit [1].
+
+[1] Calculé en ajoutant 3 mois et 0 jours au 5 septembre 2023."
+2026-12-22T17:00:49,2,M08,multi,0,42,1,0,0,1,1,2996,379,229.777,"Basé sur les informations fournies, vous pouvez bénéficier d'aides au logement. Voici les principales options :
+
+1. **Aide Mobili-Jeune** : Cette aide peut couvrir une partie de votre loyer pendant la durée de votre contrat d'apprentissage. Vous pouvez bénéficier de cette aide si vous avez moins de 30 ans et que vous êtes en contrat d'apprentissage dans une entreprise du secteur privé non agricole. Pour en savoir plus et demander cette aide, vous devrez contacter Action Logement.
+
+2. **Aide Personnalisée au Logement (APL)** : Si vous louez un logement, vous pouvez bénéficier de l'APL pour réduire le montant de votre loyer. Vous devrez contacter la Caf (ou la MSA si vous relevez de ce régime) pour en faire la demande. 
+
+3. **Prime d'activité** : Bien que ce ne soit pas directement une aide au logement, la Prime d'activité peut vous apporter un soutien financier. Son montant forfaitaire est de 638,28 €. Vous pouvez estimer vos droits à l'aide d'un simulateur de calcul.
+
+Pour obtenir plus de détails et faire la demande, vous pouvez consulter les téléservices de la Caf ou Action Logement, ou utiliser les simulateurs disponibles sur leur site web.
+
+N'hésitez pas à me poser d'autres questions si vous avez besoin d'informations supplémentaires ! [1][2][4]"
+2026-12-22T17:03:54,2,M08,multi,1,43,1,0,0,1,1,2996,304,185.358,"Basé sur les informations fournies, vous pouvez bénéficier de l'aide Mobili-Jeune, qui prend en charge une partie de votre loyer pendant la durée de votre formation en alternance. Cette aide est versée par Action logement.
+
+Pour les autres aides au logement, vous pouvez également être éligible à l'Aide Personnalisée au Logement (APL) si vous louez un logement. Vous devrez contacter la Caf pour évaluer votre éligibilité et le montant que vous pourriez obtenir.
+
+En outre, vous pouvez bénéficier de réductions sur les transports en commun. 
+
+Pour évaluer votre éligibilité et le montant de l'aide Mobili-Jeune, vous pouvez utiliser le simulateur de calcul proposé par Action logement. Pour l'APL, utilisez le simulateur de calcul proposé par la Caf.
+
+N'oubliez pas de vérifier votre éligibilité à la Prime d'activité, qui peut également vous apporter un soutien financier.
+
+Pour plus d'informations, vous pouvez consulter les fiches [1], [2], [4] et [5] mentionnées ci-dessus."
+2026-12-22T17:07:46,2,M08,multi,2,44,1,0,0,1,1,2996,415,231.302,"Basé sur les informations fournies, voici les aides au logement qui pourraient vous être proposées :
+
+1. **Aide Mobili-Jeune** : Cette aide peut couvrir une partie de votre loyer pendant la durée de votre contrat d'apprentissage. Vous pouvez bénéficier de cette aide si vous avez moins de 30 ans et que vous êtes en contrat d'apprentissage dans une entreprise privée. Pour en savoir plus et demander cette aide, vous devrez contacter Action Logement.
+
+2. **Aide Personnalisée au Logement (APL)** : Si vous louez un logement, vous pouvez bénéficier de l'APL pour réduire le montant de votre loyer. Cette aide est versée par la Caf ou la MSA selon votre régime de sécurité sociale. Pour en faire la demande, vous devrez contacter la Caf ou la MSA de votre région.
+
+3. **Prime d'activité** : Bien que ce ne soit pas une aide au logement direct, la Prime d'activité peut vous apporter un soutien financier. Son montant est de 638,28 € par mois, mais il est forfaitaire et ne dépend pas de votre situation de logement.
+
+Pour obtenir plus de détails sur ces aides et savoir si vous êtes éligible, je vous recommande de contacter directement la Caf de votre région ou d'utiliser le simulateur de la Prime d'activité pour estimer vos droits.
+
+N'oubliez pas que chaque situation est unique, et il est toujours préférable de contacter les services compétents pour obtenir des informations précises et adaptées à votre cas. [1][2][4][5]"
+2026-12-22T17:08:30,2,M09,multi,0,42,0,0,0,0,,1025,119,44.722,"Pour répondre à ta question, j'ai besoin de connaître ton âge et ton revenu mensuel. Ces informations m'aideront à te donner une réponse précise.
+
+Si tu peux me les fournir, je pourrai chercher les informations concernant le cumul de la bourse d'études avec un emploi et le nombre maximum d'heures de travail autorisées pour un étudiant boursier étranger non européen. Sinon, je te proposerai de chercher ces informations dans les fiches officielles du Service-Public."
+2026-12-22T17:08:53,2,M09,multi,1,43,0,0,0,0,,1025,75,22.338,"Pour répondre à votre question, j'ai besoin de connaître votre âge et vos revenus mensuels actuels. Ces informations m'aideront à vous donner une réponse précise.
+
+Si vous préférez, vous pouvez également me donner la ville où vous étudiez, car les plafonds de bourses peuvent varier selon les régions."
+2026-12-22T17:09:19,2,M09,multi,2,44,0,0,1,0,,1025,83,26.69,"Pour répondre à ta question, j'aurai besoin de connaître ton âge et ton revenu mensuel. Ces informations m'aideront à vérifier les conditions d'attribution de la bourse et de déterminer le nombre maximum d'heures de travail autorisées.
+
+Pour commencer, pourrais-tu me donner ton âge et ton revenu mensuel ?"
+2026-12-22T17:12:14,2,M10,multi,0,42,0,0,0,1,0,3052,241,174.72,"Il existe une aide pour le dépôt de garantie, notamment l'avance Loca-Pass attribuée par Action logement. Cette aide est destinée aux locataires ayant de faibles revenus et qui ont moins de 30 ans, sont étudiants, salariés ou préretraités du secteur privé (hors secteur agricole). 
+
+L'avance Loca-Pass est un prêt sans intérêts ni frais de dossier, dont le montant peut varier en fonction de la situation du demandeur. Pour plus de précisions sur le montant exact, il serait utile de contacter Action logement directement.
+
+Pour bénéficier de cette aide, tu devras remplir une demande auprès d'Action logement. Si tu as besoin d'aide pour créer une checklist pour cette démarche, n'hésite pas à me le faire savoir."
+2026-12-22T17:15:01,2,M10,multi,1,43,0,0,0,1,0,3052,252,166.673,"Il existe une aide pour payer le dépôt de garantie au propriétaire, notamment l'avance Loca-Pass attribuée par Action logement. Cette aide est accessible aux locataires ayant moins de 30 ans, étudiants, salariés ou préretraités du secteur privé (hors secteur agricole). L'avance Loca-Pass est un prêt sans intérêts ni frais de dossier.
+
+Concernant le montant maximal du dépôt de garantie, il ne doit pas dépasser 2 mois de loyer (hors charges). Si vous avez besoin d'aide pour couvrir ce montant, vous pouvez vous adresser à Action logement pour évaluer votre éligibilité à l'avance Loca-Pass.
+
+Si vous souhaitez plus d'informations sur l'avance Loca-Pass ou pour en faire la demande, vous pouvez contacter Action logement directement."
+2026-12-22T17:17:48,2,M10,multi,2,44,0,0,0,1,0,3050,252,167.21,"Il existe une aide pour payer le dépôt de garantie, notamment l'avance Loca-Pass attribuée par Action logement. Cette aide est accessible si vous avez moins de 30 ans, ou si vous êtes étudiant, salarié ou préretraité du secteur privé (hors secteur agricole). C'est Action logement qui vous prête le montant du dépôt de garantie sans intérêts ni frais de dossier.
+
+Concernant le montant du dépôt de garantie, il ne doit pas dépasser 2 mois de loyer (hors charges). Dans votre cas, le montant de 600 € pourrait être acceptable si votre loyer mensuel est de 300 €.
+
+Si vous souhaitez en savoir plus sur l'avance Loca-Pass ou si vous avez besoin d'aide pour l'obtenir, n'hésitez pas à me le faire savoir."
+2026-12-22T17:22:01,2,D01,documents,0,42,0,1,0,1,0,2579,138,99.575,"Je ne sais pas. Selon les informations fournies, le renouvellement d'une carte d'identité perdue se fait en présentant un dossier dans un lieu approprié, généralement un consulat ou une mairie. Cependant, le coût n'est pas mentionné. Vous pouvez vous renseigner directement auprès du service des passeports et des cartes d'identité de votre région ou consulter le site officiel du gouvernement pour obtenir le montant exact."
+2026-12-22T17:27:18,2,D02,documents,0,42,1,0,0,1,0,3877,369,316.727,"Selon les informations fournies, il n'est pas possible d'obtenir une carte d'identité en urgence. Seul un passeport peut être délivré en urgence sous certaines conditions.
+
+Pour un mineur, vous devrez fournir :
+- Justificatif de nationalité française en cas de situation particulière
+- Pièce d'identité du représentant légal
+- Justificatif de domicile
+- 1 photo d'identité de moins de 6 mois et conforme aux normes
+- 90 € en espèce, mandat, chèque ou carte bancaire
+- Tout document justifiant l'urgence du déplacement (par exemple, acte de décès, attestation d'hospitalisation)
+
+Pour un majeur, vous devrez fournir :
+- Justificatif de nationalité française en cas de situation particulière
+- 1 photo d'identité de moins de 6 mois et conforme aux normes
+- 30 € en timbre fiscal (il s'achète en ligne)
+- Tout document justifiant l'urgence du déplacement (par exemple, acte de décès, attestation d'hospitalisation)
+
+Si vous n'avez pas de passeport ou de carte d'identité, ou si celle-ci est périmée, vous devrez également fournir un justificatif de domicile.
+
+Pour plus d'informations ou pour une demande de passeport en urgence, vous pouvez contacter votre préfecture ou consulat."
+2026-12-22T17:31:02,2,D03,documents,0,42,1,0,0,1,1,3783,150,223.586,"Selon les fiches officielles du Service-Public, la photo d'identité pour une demande de carte d'identité doit avoir été prise il y a moins de 6 mois et être conforme aux normes. 
+
+Pour obtenir une carte d'identité, vous devez donc fournir une photo d'identité récente, datant de moins de 6 mois.
+
+Référence : [1], [2], [3], [4], [5]"
+2026-12-22T17:34:19,2,D04,documents,0,42,0,0,0,1,1,3429,190,197.178,"Selon les informations fournies, la durée d'un bail mobilité est comprise entre 1 et 10 mois. Ce bail est non renouvelable et non reconductible, sauf si une modification est apportée une seule fois par avenant, mais la durée totale ne peut dépasser 10 mois. Si le bail s'achève et que le locataire souhaite rester dans le logement, un nouveau bail pour le même logement peut être signé, mais il devient alors un bail d'habitation ""classique"".
+
+[Numerotation des passages utilisés : [1], [2], [3], [4], [5]]"
+2026-12-22T17:37:42,2,D05,documents,0,42,1,0,0,1,1,3602,141,202.737,"Selon les fiches officielles du Service-Public, le montant du dépôt de garantie pour un logement vide ne doit pas dépasser 1 mois de loyer (hors charges) [4]. Cependant, ce montant est indiqué dans le bail et ne peut pas être augmenté en cours de bail ou au renouvellement du bail.
+
+Si vous avez besoin de plus de précisions ou d'informations supplémentaires, n'hésitez pas à me le faire savoir."
+2026-12-22T17:41:05,2,D06,documents,0,42,1,0,0,1,0,3546,164,202.746,"Selon les fiches officielles du Service-Public, le montant du dépôt de garantie ne doit pas dépasser 2 mois de loyer (hors charges) pour un logement meublé. Cependant, ce montant ne précise pas un maximum spécifique en euros. Il est basé sur le loyer mensuel, donc le montant exact dépendra du loyer mensuel du logement.
+
+Si vous avez besoin de plus de détails ou si vous souhaitez calculer un montant spécifique, n'hésitez pas à me donner le loyer mensuel du logement."
+2026-12-22T17:46:23,2,D07,documents,0,42,0,0,0,1,0,3985,304,317.972,"Selon les informations fournies, le délai pour le propriétaire de rendre le dépôt de garantie est de 1 mois à compter du jour où le locataire rend les clés du logement [2, 4, 5]. 
+
+Si l'état des lieux de sortie montre des dégradations, le propriétaire peut retenir une partie du dépôt de garantie pour couvrir ces dégradations. Cependant, il doit fournir des documents justificatifs pour prouver que les dégradations ont été causées par le locataire [1, 2, 5].
+
+Le délai de 1 mois commence à partir du jour où le locataire rend les clés du logement, que ce soit en mains propres ou par lettre recommandée avec demande d'avis de réception [2, 5].
+
+Si vous avez des questions supplémentaires ou des détails spécifiques à clarifier, n'hésitez pas à me le faire savoir."
+2026-12-22T17:50:40,2,D08,documents,0,42,0,0,0,1,1,3411,246,257.056,"Selon les informations fournies, le locataire ne peut pas utiliser le dépôt de garantie pour payer le dernier mois de loyer. Le locataire doit payer l'intégralité du loyer jusqu'à la fin du bail. Si le locataire déduit du dernier loyer le montant du dépôt de garantie, le propriétaire peut :
+
+- Ne pas lui délivrer de quittance de loyer.
+- Faire une saisie conservatoire du montant qui lui est dû sur le compte bancaire du locataire.
+- Demander au juge de condamner le locataire à lui payer le loyer impayé et des dommages et intérêts.
+
+Pour plus d'informations sur le montant du dépôt de garantie, consultez les fiches [4] et [5].
+
+Si vous avez d'autres questions, n'hésitez pas à me les poser."
+2026-12-22T17:52:53,2,D09,documents,0,42,1,0,0,1,1,2751,166,133.023,"Selon les fiches officielles du Service-Public, le délai de préavis pour quitter un logement meublé est de 1 mois. Vous n'êtes pas obligé d'indiquer le motif de votre départ, mais si vous le faites, vous devrez fournir un document justificatif. Si vous ne spécifiez pas de motif, le délai de préavis de 3 mois s'applique.
+
+[Numerotation des passages utilisés : [1], [2], [3], [4], [5]]"
+2026-12-22T17:55:47,2,D10,documents,0,42,1,0,0,1,1,3272,91,173.694,"Selon les informations fournies, le montant maximum de l'avance Loca-Pass ne peut pas dépasser 1 200 € [1].
+
+Si vous avez d'autres questions ou besoin d'informations supplémentaires, n'hésitez pas à me le faire savoir."
+2026-12-22T17:58:49,2,D11,documents,0,42,1,0,0,1,0,3455,92,181.439,"Le montant minimum de la gratification de stage par heure est de 4,50 €. Cependant, dans certaines branches professionnelles, ce montant peut être supérieur au montant minimum légal. L'employeur doit vérifier ce montant dans la convention collective applicable. [2]"
+2026-12-22T17:59:19,2,D12,documents,0,42,0,1,0,0,,1004,70,29.791,"Je ne sais pas. Pour obtenir cette information, j'aurai besoin de chercher dans les fiches officielles du Service-Public. Pourriez-vous me donner plus de détails sur votre situation ? Par exemple, quel est votre âge ? Est-ce que vous êtes en apprentissage ou en professionnalisation ?"
+2026-12-22T18:04:45,2,D13,documents,0,42,1,0,0,1,1,4210,173,325.965,"Selon les informations fournies, pour un apprenti âgé de 18 à 20 ans en 1ère année, le salaire minimum est de 43 % du Smic, soit 815,86 €. Cependant, il est important de noter que cette valeur peut être majorée de 10 points ou 20 points si un accord collectif applicable dans l'entreprise fixe une rémunération minimale plus élevée.
+
+Pour obtenir une estimation précise, vous pouvez utiliser le simulateur de salaire d'apprenti disponible sur le site du Service-Public [2]."
+2026-12-22T18:05:16,2,D14,documents,0,42,0,0,1,0,,998,68,30.845,"Pour déterminer le montant de l'aide à la mobilité Parcoursup, j'ai besoin de connaître votre âge et vos revenus mensuels. Pourriez-vous me les fournir, s'il vous plaît ? Sinon, je chercherai dans les fiches officielles."
+2026-12-22T18:07:16,2,D15,documents,0,42,1,0,0,1,1,2581,151,120.226,"Selon les informations fournies, le montant annuel de l'aide au mérite pour un étudiant boursier est de 900 €, versé en 10 mensualités de 90 €. Vous pouvez trouver ces informations dans le passage [2].
+
+Si vous avez d'autres questions ou besoin d'informations supplémentaires, n'hésitez pas à me le faire savoir."
+2026-12-22T18:09:23,2,D16,documents,0,42,1,0,0,1,0,2609,149,125.845,"Selon les informations fournies par les fiches officielles du Service-Public, le montant du prêt étudiant garanti par l'État peut aller jusqu'à 20 000 €. Cependant, il est important de noter que ce montant peut varier en fonction de la banque qui l'accorde.
+
+Si vous avez d'autres questions ou besoin d'informations supplémentaires, n'hésitez pas à me le faire savoir."
+2026-12-22T18:09:59,2,D17,documents,0,42,0,0,1,0,,997,77,36.478,"Pour déterminer le montant de l'aide Mobili-Jeune, j'ai besoin de connaître votre âge et le type de contrat que vous avez signé (apprentissage ou professionnalisation). Pourriez-vous me fournir ces informations ? Sinon, je chercherai dans les fiches officielles pour obtenir cette information."
+2026-12-22T18:15:19,2,D18,documents,0,42,1,0,0,1,1,3690,268,319.012,"Selon les informations fournies, l'indemnité mensuelle pour un volontaire en service civique en métropole est de 504,98 € net si vous résidez en Guyane, en Martinique ou en Guadeloupe. Si vous résidez à la Réunion ou à Mayotte, l'indemnité mensuelle est de 757 € net.
+
+Si vous êtes en situation sociale ou financière difficile, vous pouvez bénéficier d'un supplément de 114,95 € net. Ce supplément est accordé si vous êtes étudiant bénéficiaire d'une bourse sur critères sociaux ou si vous avez droit au RSA.
+
+N'oubliez pas que ces sommes sont exonérées d'impôt sur le revenu et que la prestation correspondant aux frais d'alimentation ou de transport est également exonérée de cotisations sociales.
+
+Pour plus d'informations, vous pouvez consulter les fiches officielles du Service-Public [3], [4] et [5]."
+2026-12-22T18:15:51,2,D19,documents,0,42,0,0,1,0,,991,103,32.543,"Pour déterminer si un étudiant a droit au RSA, j'aurai besoin de connaître son âge, ses revenus mensuels et sa situation administrative (si elle est inscrit à l'enseignement supérieur, son statut de résident, etc.). Pourriez-vous me fournir ces informations ? Sinon, je peux chercher dans les fiches officielles du Service-Public pour obtenir une réponse. Pourriez-vous me donner plus de détails ?"
+2026-12-22T18:20:31,2,D20,documents,0,42,1,0,1,1,1,3524,367,279.495,"Selon les informations fournies, l'état des lieux fait à l'amiable entre le propriétaire et le locataire ne devrait pas engager de frais pour le locataire. En effet, la clause qui imposerait le paiement de l'état des lieux de sortie amiable serait considérée comme abusive et non écrite.
+
+Cependant, si un état des lieux amiable n'est pas possible (par exemple, si l'un des parties refuse de faire l'état des lieux ou de le signer), il faut alors faire appel à un commissaire de justice. Dans ce cas, les frais demandés par le commissaire de justice sont partagés par moitié entre le locataire et le propriétaire [5].
+
+Pour plus d'informations, vous pouvez consulter les fiches suivantes :
+- [1] État des lieux d'entrée dans un bail d'habitation — Comment faire l'état des lieux d'entrée ?
+- [4] Frais d'agence immobilière à la location d'un logement d'habitation — Qui paie les frais d'agence immobilière pour l'état des lieux de sortie ?
+- [5] Peut-on faire payer les frais d'état des lieux au locataire ? — Introduction
+
+Si vous avez d'autres questions ou besoin d'aide pour une démarche spécifique, n'hésitez pas à me le faire savoir."
+2026-12-22T18:20:55,2,S01,sans_reponse,0,42,1,1,0,,,998,59,24.55,"Je ne sais pas. Pour obtenir ces informations, il serait préférable de consulter directement le site web de la CAF de Lyon ou de contacter leur service par téléphone. Vous pouvez également vérifier si les horaires sont affichés sur leur bureau physique."
+2026-12-22T18:21:23,2,S02,sans_reponse,0,42,1,1,0,,,995,76,27.917,Je ne sais pas. Cette information spécifique sur le nombre de logements Crous disponibles à Bordeaux cette année n'est pas couverte dans les fiches officielles que je peux consulter. Je vous recommande de vous renseigner directement auprès du Crous de Bordeaux ou de consulter leur site web pour avoir les informations les plus à jour et précises.
+2026-12-22T18:21:52,2,S03,sans_reponse,0,42,1,1,0,,,1003,71,28.49,"Je ne sais pas. Pour obtenir cette information, il faudrait connaître votre situation personnelle (âge, revenus, situation familiale, etc.) et les conditions spécifiques de la bourse sur critères sociaux en 2030. Pourriez-vous me donner plus de détails sur votre situation ?"
+2026-12-22T18:26:01,2,S04,sans_reponse,0,42,0,0,0,,,3740,214,249.47,"Je ne trouve pas d'information précise sur le nombre d'étudiants qui ont touché la prime d'activité en 2025 dans les fiches consultées. Ces fiches contiennent des informations sur la manière de déclarer et de demander la prime d'activité, mais pas sur le nombre de bénéficiaires.
+
+Si vous avez besoin d'informations sur la prime d'activité, je peux vous aider sur les démarches à suivre ou les conditions de bénéficiaire. Sinon, pour obtenir le nombre de bénéficiaires, il faudrait contacter directement l'administration compétente ou consulter les statistiques officielles."
+2026-12-22T18:29:19,2,S05,sans_reponse,0,42,1,1,0,,,3334,256,197.812,"Je ne sais pas exactement quel délai vous attend pour obtenir une carte d'identité à la mairie de Nantes, car les informations fournies ne mentionnent pas spécifiquement ce délai. Cependant, selon les fiches consultées, le délai peut varier en fonction de la charge de travail de la mairie et des procédures en place.
+
+Pour obtenir une carte d'identité, vous pouvez vous rendre dans n'importe quelle mairie équipée d'une station d'enregistrement, à condition que le dépôt du dossier se fasse uniquement sur rendez-vous dans de nombreuses mairies. Pour trouver un rendez-vous, vous pouvez utiliser le moteur de recherche proposé par l'ANTS.
+
+Si vous souhaitez une checklist pour cette démarche, je peux la créer. Voulez-vous que je le fasse ?
+
+Sinon, vous pouvez également consulter le site web de l'ANTS pour obtenir plus d'informations sur les délais et les démarches spécifiques à la mairie de Nantes."
+2026-12-22T18:33:36,2,A01,ambigu,0,42,1,0,1,1,,3441,423,256.347,"Selon les informations fournies par les fiches officielles du Service-Public, le délai de préavis dépend du type de bail et de la situation du locataire. Voici les principaux points à retenir :
+
+1. **Pour un bail d'habitation vide** :
+   - Si vous n'indiquez pas de motif justifiant un préavis d'un mois, le délai de préavis est de 3 mois.
+   - Si vous avez une situation justifiant un préavis d'un mois (logement situé en zone tendue, perte d'emploi, état de santé...), vous devez le préciser dans votre lettre de congé et joindre un document justificatif.
+
+2. **Pour un bail d'habitation meublé** :
+   - Les règles sont similaires à celles du bail d'habitation vide.
+
+3. **Délai de préavis** :
+   - Le délai de préavis court à partir du jour où le locataire reçoit la lettre de congé.
+   - Si le courrier n'est pas remis au locataire qui était absent et est renvoyé au propriétaire, le délai de préavis ne peut pas commencer à courir.
+
+4. **Moyens d'envoi** :
+   - Vous pouvez utiliser une lettre recommandée avec avis de réception, un acte de commissaire de justice, ou une remise en main propre contre émargement ou récépissé signé.
+   - Pour une lettre recommandée électronique (LRE), vous devez obtenir l'accord du propriétaire pour ce mode d'envoi.
+
+Si vous avez besoin d'une checklist pour cette démarche, n'hésitez pas à me le demander."
+2026-12-22T18:34:22,2,A02,ambigu,0,42,1,0,1,0,,992,140,46.27,"Pour déterminer le montant de l'APL (Aide Personnalisée au Logement) que vous pourriez recevoir, j'ai besoin de quelques informations :
+
+- Votre revenu mensuel
+- Le nombre de personnes dans votre foyer
+- Le type de logement (location, propriétaire, etc.)
+- La surface du logement
+- La commune où vous habitez
+
+Une fois que j'aurai ces informations, je pourrai utiliser un simulateur pour estimer votre montant. Pouvez-vous me les fournir ? Si vous ne les connaissez pas, n'hésitez pas à me donner les informations dont vous disposez."
+2026-12-22T18:34:37,2,A03,ambigu,0,42,1,0,1,0,,993,36,14.764,"Pour déterminer votre salaire d'apprenti, il faut connaître votre âge. Pourriez-vous me le fournir, s'il vous plaît ?"
+2026-12-22T18:34:51,2,A04,ambigu,0,42,0,1,0,,,989,38,14.522,"Je ne sais pas. Pourriez-vous préciser de quel type de carte vous parlez ? Par exemple, une carte d'identité, une carte de transport, etc."
+2026-12-22T18:35:18,2,A05,ambigu,0,42,1,0,1,0,,989,79,26.129,"Pour déterminer si vous avez droit à une bourse, il faut connaître votre âge, vos revenus mensuels, votre situation scolaire et le type d'établissement où vous étudiez. Pouvez-vous me fournir ces informations ? Sinon, je peux chercher dans les fiches officielles pour obtenir les critères généraux."
